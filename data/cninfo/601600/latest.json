@@ -1,9 +1,9 @@
 {
   "stock_code": "601600",
   "stock_name": "中国铝业",
-  "report_date": "2026-11-21T00:00:00.000+00:00",
-  "fetched_at": "2026-11-26T08:55:03+08:00",
-  "content_hash": "sha256:39cd9f4532de71034c120b1af294767c8490c0f467e2e26c11d1b3e558538b38",
+  "report_date": null,
+  "fetched_at": "2026-11-30T07:03:51+08:00",
+  "content_hash": "sha256:4a5e5c761745a509fe509e1e622be2d70ae54529dff3ace69b79242215b9bce3",
   "bundle": {
     "company": {
       "stock_code": "601600",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-11-21T00:00:00.000+00:00",
+      "report_date": null,
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.01
+          "value": null
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-21T00:00:00.000+00:00"
+          "value": null
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.01
+          "value": null
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-21T00:00:00.000+00:00"
+          "value": null
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 9208668000.0,
         "F020N": 13210792779,
         "F021N": 13203339905,
-        "F005N": 0.01,
-        "ENDDATE": "2026-11-21T00:00:00.000+00:00"
+        "F005N": null,
+        "ENDDATE": null
       }
     },
     "main_indicators": {
