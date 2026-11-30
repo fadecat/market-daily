@@ -1,12 +1,12 @@
 {
   "strategy": "cb_three_low",
-  "last_run_date": "2026-11-28",
-  "portfolio_nav": 0.892648,
+  "last_run_date": "2026-12-01",
+  "portfolio_nav": 0.907786,
   "initial_nav": 1.0,
   "target_count": 10,
   "hold_tolerance": 5,
-  "last_snapshot_signature": "f346b7fb4da90716b019c1d89b72ff63",
-  "updated_at": "2026-11-28 01:41:11",
+  "last_snapshot_signature": "fac7d1c4bd6e11075fb47ddb0f586ceb",
+  "updated_at": "2026-12-01 04:32:47",
   "holdings_history": [
     {
       "date": "2026-08-08",
@@ -18840,6 +18840,286 @@
           "dblow": 171.66,
           "premium_rt": 40.72,
           "curr_iss_amt": 5.996
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "holdings": [
+        {
+          "code": "123187",
+          "name": "超达转债",
+          "price": 151.666,
+          "rank": 1
+        },
+        {
+          "code": "113695",
+          "name": "华辰转债",
+          "price": 142.565,
+          "rank": 2
+        },
+        {
+          "code": "123207",
+          "name": "冠中转债",
+          "price": 157.25,
+          "rank": 3
+        },
+        {
+          "code": "123189",
+          "name": "晓鸣转债",
+          "price": 126.3,
+          "rank": 4
+        },
+        {
+          "code": "123211",
+          "name": "阳谷转债",
+          "price": 152.5,
+          "rank": 5
+        },
+        {
+          "code": "123160",
+          "name": "泰福转债",
+          "price": 145.539,
+          "rank": 6
+        },
+        {
+          "code": "113686",
+          "name": "泰瑞转债",
+          "price": 142.771,
+          "rank": 8
+        },
+        {
+          "code": "123199",
+          "name": "山河转债",
+          "price": 124.922,
+          "rank": 10
+        },
+        {
+          "code": "123222",
+          "name": "博俊转债",
+          "price": 131.237,
+          "rank": 13
+        },
+        {
+          "code": "111017",
+          "name": "蓝天转债",
+          "price": 119.053,
+          "rank": 15
+        }
+      ],
+      "nav": 0.907786,
+      "prev_nav": 0.892648,
+      "daily_return": 0.016958,
+      "selection": [
+        {
+          "code": "123187",
+          "name": "超达转债",
+          "price": 151.666,
+          "rank": 1,
+          "total_score": 354.0,
+          "selected": true,
+          "sw_cd": "280205",
+          "stock_nm": "超达装备",
+          "stock_price": 26.14,
+          "dblow": 177.75,
+          "premium_rt": 26.08,
+          "curr_iss_amt": 2.242
+        },
+        {
+          "code": "113695",
+          "name": "华辰转债",
+          "price": 142.565,
+          "rank": 2,
+          "total_score": 346.0,
+          "selected": true,
+          "sw_cd": "630801",
+          "stock_nm": "江苏华辰",
+          "stock_price": 21.18,
+          "dblow": 154.91,
+          "premium_rt": 12.34,
+          "curr_iss_amt": 4.597
+        },
+        {
+          "code": "123207",
+          "name": "冠中转债",
+          "price": 157.25,
+          "rank": 3,
+          "total_score": 344.0,
+          "selected": true,
+          "sw_cd": "620307",
+          "stock_nm": "冠中生态",
+          "stock_price": 12.62,
+          "dblow": 187.34,
+          "premium_rt": 30.09,
+          "curr_iss_amt": 1.455
+        },
+        {
+          "code": "123189",
+          "name": "晓鸣转债",
+          "price": 126.3,
+          "rank": 4,
+          "total_score": 342.0,
+          "selected": true,
+          "sw_cd": "110703",
+          "stock_nm": "晓鸣股份",
+          "stock_price": 13.89,
+          "dblow": 164.33,
+          "premium_rt": 38.03,
+          "curr_iss_amt": 3.286
+        },
+        {
+          "code": "123211",
+          "name": "阳谷转债",
+          "price": 152.5,
+          "rank": 5,
+          "total_score": 340.0,
+          "selected": true,
+          "sw_cd": "220604",
+          "stock_nm": "阳谷华泰",
+          "stock_price": 10.8,
+          "dblow": 181.84,
+          "premium_rt": 29.34,
+          "curr_iss_amt": 3.07
+        },
+        {
+          "code": "123160",
+          "name": "泰福转债",
+          "price": 145.539,
+          "rank": 6,
+          "total_score": 334.0,
+          "selected": true,
+          "sw_cd": "640106",
+          "stock_nm": "泰福泵业",
+          "stock_price": 20.74,
+          "dblow": 183.78,
+          "premium_rt": 38.24,
+          "curr_iss_amt": 2.314
+        },
+        {
+          "code": "123138",
+          "name": "丝路转债",
+          "price": 135.0,
+          "rank": 7,
+          "total_score": 333.0,
+          "selected": false,
+          "sw_cd": "710401",
+          "stock_nm": "丝路视觉",
+          "stock_price": 25.16,
+          "dblow": 177.35,
+          "premium_rt": 42.35,
+          "curr_iss_amt": 2.393
+        },
+        {
+          "code": "113686",
+          "name": "泰瑞转债",
+          "price": 142.771,
+          "rank": 8,
+          "total_score": 330.0,
+          "selected": true,
+          "sw_cd": "640209",
+          "stock_nm": "泰瑞机器",
+          "stock_price": 8.52,
+          "dblow": 176.83,
+          "premium_rt": 34.06,
+          "curr_iss_amt": 3.363
+        },
+        {
+          "code": "123154",
+          "name": "火星转债",
+          "price": 127.188,
+          "rank": 9,
+          "total_score": 321.0,
+          "selected": false,
+          "sw_cd": "330401",
+          "stock_nm": "火星人",
+          "stock_price": 9.04,
+          "dblow": 158.74,
+          "premium_rt": 31.55,
+          "curr_iss_amt": 5.289
+        },
+        {
+          "code": "123199",
+          "name": "山河转债",
+          "price": 124.922,
+          "rank": 10,
+          "total_score": 318.0,
+          "selected": true,
+          "sw_cd": "370101",
+          "stock_nm": "山河药辅",
+          "stock_price": 10.99,
+          "dblow": 172.69,
+          "premium_rt": 47.77,
+          "curr_iss_amt": 3.197
+        },
+        {
+          "code": "111003",
+          "name": "聚合转债",
+          "price": 130.151,
+          "rank": 11,
+          "total_score": 318.0,
+          "selected": false,
+          "sw_cd": "220406",
+          "stock_nm": "聚合顺",
+          "stock_price": 7.58,
+          "dblow": 182.11,
+          "premium_rt": 51.96,
+          "curr_iss_amt": 2.035
+        },
+        {
+          "code": "127055",
+          "name": "精装转债",
+          "price": 149.9,
+          "rank": 12,
+          "total_score": 312.0,
+          "selected": false,
+          "sw_cd": "620201",
+          "stock_nm": "中天精装",
+          "stock_price": 19.38,
+          "dblow": 192.99,
+          "premium_rt": 43.09,
+          "curr_iss_amt": 2.081
+        },
+        {
+          "code": "123222",
+          "name": "博俊转债",
+          "price": 131.237,
+          "rank": 13,
+          "total_score": 304.0,
+          "selected": true,
+          "sw_cd": "280205",
+          "stock_nm": "博俊科技",
+          "stock_price": 14.08,
+          "dblow": 184.66,
+          "premium_rt": 53.42,
+          "curr_iss_amt": 2.438
+        },
+        {
+          "code": "123209",
+          "name": "聚隆转债",
+          "price": 141.0,
+          "rank": 14,
+          "total_score": 304.0,
+          "selected": false,
+          "sw_cd": "220503",
+          "stock_nm": "南京聚隆",
+          "stock_price": 16.4,
+          "dblow": 191.54,
+          "premium_rt": 50.54,
+          "curr_iss_amt": 1.672
+        },
+        {
+          "code": "111017",
+          "name": "蓝天转债",
+          "price": 119.053,
+          "rank": 15,
+          "total_score": 302.0,
+          "selected": true,
+          "sw_cd": "410301",
+          "stock_nm": "蓝天燃气",
+          "stock_price": 5.88,
+          "dblow": 155.11,
+          "premium_rt": 36.06,
+          "curr_iss_amt": 6.715
         }
       ]
     }
