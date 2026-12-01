@@ -1,9 +1,9 @@
 {
   "stock_code": "600938",
   "stock_name": "中国海油",
-  "report_date": null,
-  "fetched_at": "2026-11-30T07:03:51+08:00",
-  "content_hash": "sha256:93606c206e69991ca5057ef283b6a5ac57567bb0ea6b0fd2a935d9199d005475",
+  "report_date": "2026-11-28T00:00:00.000+00:00",
+  "fetched_at": "2026-12-01T15:37:37+08:00",
+  "content_hash": "sha256:011332bf237b9a5e197a1e5649a8a0efbf26ba0ab993379d19768ed7d7e52cf8",
   "bundle": {
     "company": {
       "stock_code": "600938",
@@ -14,25 +14,25 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-11-28T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.32
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2990000000
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2990000000
+          "value": null
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-11-28T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.32
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2990000000
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2990000000
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-11-28T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 29.831,
         "F115N": 14322000000.0,
         "F111N": 47575000000.0,
-        "F020N": 2990000000,
-        "F021N": 2990000000,
-        "F005N": null,
-        "ENDDATE": null
+        "F020N": null,
+        "F021N": null,
+        "F005N": 1.32,
+        "ENDDATE": "2026-11-28T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

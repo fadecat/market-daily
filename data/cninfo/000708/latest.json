@@ -1,9 +1,9 @@
 {
   "stock_code": "000708",
   "stock_name": "中信特钢",
-  "report_date": null,
-  "fetched_at": "2026-11-30T07:03:51+08:00",
-  "content_hash": "sha256:982079cf2943ab0a60de83e51822938c81b990182caae0e431905ed2342418b5",
+  "report_date": "2026-11-28T00:00:00.000+00:00",
+  "fetched_at": "2026-12-01T15:37:37+08:00",
+  "content_hash": "sha256:a53fe19caf79b7b0f14e848055fb6b4b673c3b1fd87b22721d453920255703ad",
   "bundle": {
     "company": {
       "stock_code": "000708",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-11-28T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.3
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-11-28T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.3
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-11-28T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 9260129093.91,
         "F020N": 5047159056,
         "F021N": 5047159056,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 0.3,
+        "ENDDATE": "2026-11-28T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
