@@ -2,8 +2,8 @@
   "stock_code": "600938",
   "stock_name": "中国海油",
   "report_date": "2026-11-28T00:00:00.000+00:00",
-  "fetched_at": "2026-12-01T15:37:37+08:00",
-  "content_hash": "sha256:011332bf237b9a5e197a1e5649a8a0efbf26ba0ab993379d19768ed7d7e52cf8",
+  "fetched_at": "2026-12-02T22:24:26+08:00",
+  "content_hash": "sha256:5ccdc0ce79b2b260657fd9687bbdf5b09251cf732a7699a4229d663435c49c59",
   "bundle": {
     "company": {
       "stock_code": "600938",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 2990000000
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 2990000000
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 2990000000
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 2990000000
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 29.831,
         "F115N": 14322000000.0,
         "F111N": 47575000000.0,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 2990000000,
+        "F021N": 2990000000,
         "F005N": 1.32,
         "ENDDATE": "2026-11-28T00:00:00.000+00:00"
       }
