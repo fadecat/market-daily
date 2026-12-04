@@ -5,6 +5,32 @@
       "id": "110084",
       "cell": {
         "bond_id": "110084",
+        "last_chg_dt": "2026-12-04",
+        "ytm_rt": "-3.99%",
+        "premium_rt": "43.81%",
+        "convert_value": "81.12",
+        "price": "116.667",
+        "volume": "8290.71",
+        "stock_volume": 703800,
+        "sprice": "5.20",
+        "curr_iss_amt": "8.157",
+        "cflg": "Y",
+        "bqflg": "Y",
+        "_scnt": "-",
+        "_type": "-",
+        "_start_dt": "-",
+        "_end_dt": "-",
+        "_skip_dt": "-",
+        "_cnt": "-",
+        "convert_price_tips": "-",
+        "amt_change": "-",
+        "turnover_rt": "8.63"
+      }
+    },
+    {
+      "id": "110084",
+      "cell": {
+        "bond_id": "110084",
         "last_chg_dt": "2026-12-03",
         "ytm_rt": "-5.01%",
         "premium_rt": "39.55%",
@@ -754,35 +780,9 @@
         "amt_change": "-",
         "turnover_rt": "7.95"
       }
-    },
-    {
-      "id": "110084",
-      "cell": {
-        "bond_id": "110084",
-        "last_chg_dt": "2026-10-23",
-        "ytm_rt": "-7.95%",
-        "premium_rt": "30.00%",
-        "convert_value": "94.70",
-        "price": "123.103",
-        "volume": "6092.19",
-        "stock_volume": 499950,
-        "sprice": "6.07",
-        "curr_iss_amt": "8.157",
-        "cflg": "Y",
-        "bqflg": "Y",
-        "_scnt": "-",
-        "_type": "-",
-        "_start_dt": "-",
-        "_end_dt": "-",
-        "_skip_dt": "-",
-        "_cnt": "-",
-        "convert_price_tips": "2026年中每股派0.01084元  转股价由6.420调整为6.410",
-        "amt_change": "-",
-        "turnover_rt": "6.13"
-      }
     }
   ],
   "total": 30,
   "bond_id": "110084",
-  "fetched_at": "2026-12-03"
+  "fetched_at": "2026-12-05"
 }
