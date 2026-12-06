@@ -1,9 +1,9 @@
 {
   "stock_code": "601166",
   "stock_name": "兴业银行",
-  "report_date": "2026-11-28T00:00:00.000+00:00",
-  "fetched_at": "2026-12-01T15:37:37+08:00",
-  "content_hash": "sha256:350c2a711a4e3d9262e112f8987921acbd5977dda791bc295c649c04a7e92f99",
+  "report_date": null,
+  "fetched_at": "2026-12-07T07:12:06+08:00",
+  "content_hash": "sha256:97d981354dde0b2e9dd18657d2454849cd94b68ccacbbe0f1e6492245445ca40",
   "bundle": {
     "company": {
       "stock_code": "601166",
@@ -14,13 +14,13 @@
       "sign": 2
     },
     "head_strip": {
-      "report_date": "2026-11-28T00:00:00.000+00:00",
+      "report_date": null,
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.7
+          "value": null
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-28T00:00:00.000+00:00"
+          "value": null
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.7
+          "value": null
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-28T00:00:00.000+00:00"
+          "value": null
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": null,
         "F020N": 21162867045,
         "F021N": 21162867045,
-        "F005N": 0.7,
-        "ENDDATE": "2026-11-28T00:00:00.000+00:00"
+        "F005N": null,
+        "ENDDATE": null
       }
     },
     "main_indicators": {
