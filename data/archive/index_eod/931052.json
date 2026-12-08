@@ -1,10 +1,9 @@
 {
   "source": "https://cdn.efunds.com.cn/etf-net/index_eod_price_931052.json",
   "index_code": "931052",
-  "updated_at": "2026-12-08T04:25:45.849640+08:00",
+  "updated_at": "2026-12-08T16:00:21.708521+08:00",
   "records": [
     {
-      "pctChg1D": null,
       "pxClose": 1000.0,
       "trdCode": "931052",
       "trdDt": "2007-06-29"
@@ -28358,6 +28357,12 @@
       "pxClose": 3484.8472,
       "trdCode": "931052",
       "trdDt": "2026-12-07"
+    },
+    {
+      "pctChg1D": 0.86685867,
+      "pxClose": 3515.0559,
+      "trdCode": "931052",
+      "trdDt": "2026-12-08"
     }
   ]
 }
