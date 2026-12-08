@@ -1,9 +1,9 @@
 {
   "stock_code": "600362",
   "stock_name": "江西铜业",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:b64926bb18130a0c9ee9acc67cb4037352e3e2edd23f296e1a59c3d5abf0e1ec",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:85c0685c385203460a9645fbd01f92999c589b82a8446950b8a6d68ccbb869e1",
   "bundle": {
     "company": {
       "stock_code": "600362",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.04
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.04
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 8865663925.0,
         "F020N": 2075247405,
         "F021N": 2075247405,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 0.04,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

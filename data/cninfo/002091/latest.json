@@ -1,9 +1,9 @@
 {
   "stock_code": "002091",
   "stock_name": "江苏国泰",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:51e836c8e5e723f84a089aeeba284655ae6e0f5fad2801cf934aeacbf73386e6",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:ee3133beaf2b5cfbab574e338febbb0bb44ae92bd350d334d25c4a492cd677bf",
   "bundle": {
     "company": {
       "stock_code": "002091",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.39
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.39
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 8796088779.12,
         "F020N": 1627732642,
         "F021N": 1602376979,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 1.39,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

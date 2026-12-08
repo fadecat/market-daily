@@ -1,9 +1,9 @@
 {
   "stock_code": "600039",
   "stock_name": "四川路桥",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:742ce3af9888388409632c2b35c83f1ed66cd2d08deee10254d64c94b2b4405e",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:c3a1b1835cb0749de6f3c2ea546f08b96d72a571b0b2a444b41bd7d7bfc0d01a",
   "bundle": {
     "company": {
       "stock_code": "600039",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 10.55
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 10.55
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 31686712214.14,
         "F020N": 8695590645,
         "F021N": 8695590645,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 10.55,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

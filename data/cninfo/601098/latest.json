@@ -1,9 +1,9 @@
 {
   "stock_code": "601098",
   "stock_name": "中南传媒",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:25a67fcb3dbfb427bae498058d395591d4ca19d150218bd7a1bc7e3fd68e74de",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:28e83c4306cc5ddd962d361fbf3d1ed0701974b9e25185558cc4d5be3efed633",
   "bundle": {
     "company": {
       "stock_code": "601098",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.5
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.5
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 1698795773.41,
         "F020N": 1796000000,
         "F021N": 1796000000,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 1.5,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

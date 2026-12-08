@@ -1,9 +1,9 @@
 {
   "stock_code": "600096",
   "stock_name": "云天化",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:5c3d4fdba142127bc7cfdc2b785cc12b9b3a2f56880cbe1587a08f8d885ec410",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:6987c83c8c5e35a9f29403588dd368969a539760dab63c615ec835a504bc8421",
   "bundle": {
     "company": {
       "stock_code": "600096",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.43
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.43
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 480755451.93,
         "F020N": 1822990731,
         "F021N": 1822990731,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 0.43,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

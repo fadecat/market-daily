@@ -1,9 +1,9 @@
 {
   "stock_code": "600483",
   "stock_name": "福能股份",
-  "report_date": null,
-  "fetched_at": "2026-12-07T07:12:06+08:00",
-  "content_hash": "sha256:d03ddb9eec50102c2e80bb14387364b249b36f1787f654076791e7f0294f1e1d",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-08T13:37:13+08:00",
+  "content_hash": "sha256:530070b239b50834e15c69dbe3e6b3ba82c28fb7829e15d03050641862386060",
   "bundle": {
     "company": {
       "stock_code": "600483",
@@ -14,25 +14,25 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.95
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2780148606
+          "value": 2780148712
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2780148606
+          "value": 2780148712
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.95
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2780148606
+          "value": 2780148712
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2780148606
+          "value": 2780148712
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 39.5,
         "F115N": 70584170.73,
         "F111N": 4603566643.05,
-        "F020N": 2780148606,
-        "F021N": 2780148606,
-        "F005N": null,
-        "ENDDATE": null
+        "F020N": 2780148712,
+        "F021N": 2780148712,
+        "F005N": 0.95,
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
