@@ -2,8 +2,8 @@
   "stock_code": "601336",
   "stock_name": "新华保险",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:1a13552cca82eea781324099bfefda441d4b36630a2fb12c9133fe98ad50a541",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:30687774bacfa14b60b88400d1a407015393be91919d912bb4d4733264d34e0c",
   "bundle": {
     "company": {
       "stock_code": "601336",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2085439340
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2085439340
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2085439340
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2085439340
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 93.114,
         "F115N": null,
         "F111N": null,
-        "F020N": 2085439340,
-        "F021N": 2085439340,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.22,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

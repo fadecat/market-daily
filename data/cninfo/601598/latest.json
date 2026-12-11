@@ -2,8 +2,8 @@
   "stock_code": "601598",
   "stock_name": "中国外运",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:8ab05fab1fceb3d068e4396ea74d5fcda98ce088fba2b789b63d307a2406197b",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:6b1529c37f9aec3e0bdf45eb30f1569f237809af05e8e1d3c0233a34e2061df9",
   "bundle": {
     "company": {
       "stock_code": "601598",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5157470227
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5157470227
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5157470227
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5157470227
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 46.909,
         "F115N": 1482574149.32,
         "F111N": 17651525183.13,
-        "F020N": 5157470227,
-        "F021N": 5157470227,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.87,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

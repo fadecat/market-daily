@@ -2,8 +2,8 @@
   "stock_code": "601688",
   "stock_name": "华泰证券",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:cb67a79d16958029bb4d4dc3c92471c0c2b42d698d72e101731e251903ac3fc0",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:259abc09f2cc5bb7b5686d6c286ba3985c5822fe9e45f4ef9dfe3c5225505ce2",
   "bundle": {
     "company": {
       "stock_code": "601688",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 7307818106
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 7306758106
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 7307818106
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 7306758106
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 82.598,
         "F115N": 237560226.97,
         "F111N": null,
-        "F020N": 7307818106,
-        "F021N": 7306758106,
+        "F020N": null,
+        "F021N": null,
         "F005N": 1.04,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

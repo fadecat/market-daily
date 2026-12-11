@@ -2,8 +2,8 @@
   "stock_code": "605599",
   "stock_name": "菜百股份",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:1cfefe7da8078a7b8cb68e0c6c0fce0b4e3f0b83e84927cb16fdc0dcb5550eb0",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:36f378b0ebc37f04fd4737bb42add9e698f14ccd79153e6e52dc84528c615e13",
   "bundle": {
     "company": {
       "stock_code": "605599",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 777777800
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 777777800
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 777777800
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 777777800
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 49.645,
         "F115N": null,
         "F111N": 145356855.61,
-        "F020N": 777777800,
-        "F021N": 777777800,
+        "F020N": null,
+        "F021N": null,
         "F005N": 8.68,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

@@ -2,8 +2,8 @@
   "stock_code": "601166",
   "stock_name": "兴业银行",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:92e425dce20b3dfc61434c7c15e98c5e9c148607f1484238426cfe16533b8a94",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:e0db7171224345d670cb380562c9b4a34b0840663a3e214af8bef5e48b3f97ec",
   "bundle": {
     "company": {
       "stock_code": "601166",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 21162867045
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 21162867045
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 21162867045
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 21162867045
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 91.34,
         "F115N": 532000000.0,
         "F111N": null,
-        "F020N": 21162867045,
-        "F021N": 21162867045,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.7,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

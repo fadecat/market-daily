@@ -2,8 +2,8 @@
   "stock_code": "600483",
   "stock_name": "福能股份",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:530070b239b50834e15c69dbe3e6b3ba82c28fb7829e15d03050641862386060",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:3cf341cad9a9128b48803acb1a891c5fef0e897f96de0e580c2e353cb20ce2c8",
   "bundle": {
     "company": {
       "stock_code": "600483",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2780148712
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2780148712
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2780148712
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2780148712
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 39.5,
         "F115N": 70584170.73,
         "F111N": 4603566643.05,
-        "F020N": 2780148712,
-        "F021N": 2780148712,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.95,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

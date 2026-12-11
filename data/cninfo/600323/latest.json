@@ -2,8 +2,8 @@
   "stock_code": "600323",
   "stock_name": "瀚蓝环境",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-09T10:27:21+08:00",
-  "content_hash": "sha256:c0df55b1948900740f4b0ad55f8f57aaf445c114078a4c97f2339c14ce5d2c1a",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:32f057c314f02af837ad6cfc0c6b460b800b4e63be566d6a1e82cb9103db472c",
   "bundle": {
     "company": {
       "stock_code": "600323",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 815347146
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 815347146
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 815347146
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 815347146
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 68.104,
         "F115N": 1392551053.2,
         "F111N": 9422094019.81,
-        "F020N": 815347146,
-        "F021N": 815347146,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.51,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

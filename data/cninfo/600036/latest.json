@@ -2,8 +2,8 @@
   "stock_code": "600036",
   "stock_name": "招商银行",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-10T14:44:02+08:00",
-  "content_hash": "sha256:c99e5a91652926748031e1dcbeaf780084c27e1c2936e1f1c42590e00af1e523",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:3b62a13b5798f1f3113378eeb8da887e5eae02b85b06055c55239e15d0f05caa",
   "bundle": {
     "company": {
       "stock_code": "600036",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 20628944429
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 20628944429
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 20628944429
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 20628944429
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 89.895,
         "F115N": 9954000000.0,
         "F111N": null,
-        "F020N": 20628944429,
-        "F021N": 20628944429,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.61,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

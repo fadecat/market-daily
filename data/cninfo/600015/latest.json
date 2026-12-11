@@ -2,8 +2,8 @@
   "stock_code": "600015",
   "stock_name": "华夏银行",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:25b613c564b89fc53bc06250910981acf5493e25b5c7d18fc7cbb386d769f701",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:2a8d518af4416112e807c0f458abeeac2de868ff86ed15c3e4afd963ac398b44",
   "bundle": {
     "company": {
       "stock_code": "600015",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 15914928468
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 15387223983
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 15914928468
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 15387223983
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 91.877,
         "F115N": null,
         "F111N": null,
-        "F020N": 15914928468,
-        "F021N": 15387223983,
+        "F020N": null,
+        "F021N": null,
         "F005N": 1.06,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

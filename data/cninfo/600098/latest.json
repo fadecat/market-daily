@@ -2,8 +2,8 @@
   "stock_code": "600098",
   "stock_name": "广州发展",
   "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:3abdbe78ea7cc886dc618338b2486072344fb85805378d93b500c8fc32269f1f",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:a1f73bc33a207bda7d58acc0f93db59fe2e5b696dee754fd5bc8d848b1e4843b",
   "bundle": {
     "company": {
       "stock_code": "600098",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 3505864981
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 3505864981
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 3505864981
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 3505864981
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 64.624,
         "F115N": 1292649734.74,
         "F111N": 3889722215.41,
-        "F020N": 3505864981,
-        "F021N": 3505864981,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.69,
         "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }

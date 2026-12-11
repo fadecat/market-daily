@@ -1,9 +1,9 @@
 {
   "stock_code": "600970",
   "stock_name": "中材国际",
-  "report_date": "2026-11-14T00:00:00.000+00:00",
-  "fetched_at": "2026-11-21T00:00:00+08:00",
-  "content_hash": "sha256:b80579a855794f6327d8a5bedd0a6c6f191dd878a50cb7ce9a2b0bed38807d3a",
+  "report_date": "2026-12-05T00:00:00.000+00:00",
+  "fetched_at": "2026-12-11T16:26:20+08:00",
+  "content_hash": "sha256:de6ed3f9a003c1bd3201c376f3303f435fb87813d1ed844c676c82b1d4c12c6e",
   "bundle": {
     "company": {
       "stock_code": "600970",
@@ -14,7 +14,7 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-11-14T00:00:00.000+00:00",
+      "report_date": "2026-12-05T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2621812924
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2621812924
+          "value": null
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-14T00:00:00.000+00:00"
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2621812924
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2621812924
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-14T00:00:00.000+00:00"
+          "value": "2026-12-05T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 62.346,
         "F115N": 658796842.17,
         "F111N": 12372797151.27,
-        "F020N": 2621812924,
-        "F021N": 2621812924,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.05,
-        "ENDDATE": "2026-11-14T00:00:00.000+00:00"
+        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
