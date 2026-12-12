@@ -5,6 +5,32 @@
       "id": "113665",
       "cell": {
         "bond_id": "113665",
+        "last_chg_dt": "2026-12-11",
+        "ytm_rt": "0.09%",
+        "premium_rt": "64.41%",
+        "convert_value": "71.95",
+        "price": "118.289",
+        "volume": "1615.50",
+        "stock_volume": 136700,
+        "sprice": "4.54",
+        "curr_iss_amt": "3.596",
+        "cflg": "Y",
+        "bqflg": "Y",
+        "_scnt": "-",
+        "_type": "-",
+        "_start_dt": "-",
+        "_end_dt": "-",
+        "_skip_dt": "-",
+        "_cnt": "-",
+        "convert_price_tips": "-",
+        "amt_change": "-",
+        "turnover_rt": "3.80"
+      }
+    },
+    {
+      "id": "113665",
+      "cell": {
+        "bond_id": "113665",
         "last_chg_dt": "2026-12-10",
         "ytm_rt": "0.04%",
         "premium_rt": "68.27%",
@@ -754,35 +780,9 @@
         "amt_change": "-",
         "turnover_rt": "8.94"
       }
-    },
-    {
-      "id": "113665",
-      "cell": {
-        "bond_id": "113665",
-        "last_chg_dt": "2026-10-30",
-        "ytm_rt": "-1.12%",
-        "premium_rt": "64.25%",
-        "convert_value": "73.85",
-        "price": "121.301",
-        "volume": "7498.27",
-        "stock_volume": 605150,
-        "sprice": "4.66",
-        "curr_iss_amt": "3.596",
-        "cflg": "Y",
-        "bqflg": "Y",
-        "_scnt": "-",
-        "_type": "-",
-        "_start_dt": "-",
-        "_end_dt": "-",
-        "_skip_dt": "-",
-        "_cnt": "-",
-        "convert_price_tips": "-",
-        "amt_change": "-",
-        "turnover_rt": "16.83"
-      }
     }
   ],
   "total": 30,
   "bond_id": "113665",
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
 }
