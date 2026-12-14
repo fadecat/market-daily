@@ -1,9 +1,9 @@
 {
   "stock_code": "605599",
   "stock_name": "菜百股份",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-11T16:26:20+08:00",
-  "content_hash": "sha256:36f378b0ebc37f04fd4737bb42add9e698f14ccd79153e6e52dc84528c615e13",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-14T15:00:29+08:00",
+  "content_hash": "sha256:65fedcb3ce43ff203375fc1f2d99afdf8f442cbe6b9433099ac8b8009b45f07f",
   "bundle": {
     "company": {
       "stock_code": "605599",
@@ -14,7 +14,7 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 777777800
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 777777800
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 777777800
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 777777800
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 49.645,
         "F115N": null,
         "F111N": 145356855.61,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 777777800,
+        "F021N": 777777800,
         "F005N": 8.68,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

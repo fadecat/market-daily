@@ -1,9 +1,9 @@
 {
   "stock_code": "601598",
   "stock_name": "中国外运",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-11T16:26:20+08:00",
-  "content_hash": "sha256:6b1529c37f9aec3e0bdf45eb30f1569f237809af05e8e1d3c0233a34e2061df9",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-14T15:00:29+08:00",
+  "content_hash": "sha256:98c842547fbad1055c4948e7986b169181eaa85241646e504c28022e42759c1d",
   "bundle": {
     "company": {
       "stock_code": "601598",
@@ -14,25 +14,25 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.87
+          "value": 0.96
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 5157470227
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 5157470227
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.87
+          "value": 0.96
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 5157470227
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 5157470227
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 46.909,
         "F115N": 1482574149.32,
         "F111N": 17651525183.13,
-        "F020N": null,
-        "F021N": null,
-        "F005N": 0.87,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "F020N": 5157470227,
+        "F021N": 5157470227,
+        "F005N": 0.96,
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

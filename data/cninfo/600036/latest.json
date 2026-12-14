@@ -1,9 +1,9 @@
 {
   "stock_code": "600036",
   "stock_name": "招商银行",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-11T16:26:20+08:00",
-  "content_hash": "sha256:3b62a13b5798f1f3113378eeb8da887e5eae02b85b06055c55239e15d0f05caa",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-14T15:00:29+08:00",
+  "content_hash": "sha256:f3be8a3d62d87a4c40b52d3142c0ae3a9c988e1b0c3e267a86f5086c706607c4",
   "bundle": {
     "company": {
       "stock_code": "600036",
@@ -14,25 +14,25 @@
       "sign": 2
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.61
+          "value": 0.65
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 20628944429
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 20628944429
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.61
+          "value": 0.65
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 20628944429
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 20628944429
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 89.895,
         "F115N": 9954000000.0,
         "F111N": null,
-        "F020N": null,
-        "F021N": null,
-        "F005N": 0.61,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "F020N": 20628944429,
+        "F021N": 20628944429,
+        "F005N": 0.65,
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

@@ -1,9 +1,9 @@
 {
   "stock_code": "600096",
   "stock_name": "云天化",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-11T16:26:20+08:00",
-  "content_hash": "sha256:6f6d1210f1cbf994a6285d7d8f83352a22b476a1468ea1d0d9edebfb9a3d079a",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-14T15:00:29+08:00",
+  "content_hash": "sha256:f1fd3bcc590119ef3a9fda5c98df43190b1f9fd4ec4a20cfe8ec0e197b4df159",
   "bundle": {
     "company": {
       "stock_code": "600096",
@@ -14,25 +14,25 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.43
+          "value": 0.44
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 1822990731
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 1822990731
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.43
+          "value": 0.44
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 1822990731
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 1822990731
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 47.575,
         "F115N": 86713377.25,
         "F111N": 480755451.93,
-        "F020N": null,
-        "F021N": null,
-        "F005N": 0.43,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "F020N": 1822990731,
+        "F021N": 1822990731,
+        "F005N": 0.44,
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

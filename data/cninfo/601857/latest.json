@@ -1,9 +1,9 @@
 {
   "stock_code": "601857",
   "stock_name": "中国石油",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-11T16:26:20+08:00",
-  "content_hash": "sha256:218caf22ffbe2f2fd4b31c8a18e21e7d6ee6d97b9e77367ef0198f8f84444957",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-14T15:00:29+08:00",
+  "content_hash": "sha256:a69059da7913e9991258d4d4492d4551e601e449d7277620d9da01fd417fa326",
   "bundle": {
     "company": {
       "stock_code": "601857",
@@ -14,25 +14,25 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.07
+          "value": 0.08
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 161922077818
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 161922077818
         },
         {
           "field": "F041N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,19 +88,19 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.07
+          "value": 0.08
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 161922077818
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 161922077818
         },
         "负债率": {
           "field": "F041N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -159,10 +159,10 @@
         "F041N": 40.575,
         "F115N": 6963000000.0,
         "F111N": 119441000000.0,
-        "F020N": null,
-        "F021N": null,
-        "F005N": 0.07,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "F020N": 161922077818,
+        "F021N": 161922077818,
+        "F005N": 0.08,
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
