@@ -1,9 +1,9 @@
 {
   "stock_code": "601318",
   "stock_name": "中国平安",
-  "report_date": "2026-11-21T00:00:00.000+00:00",
-  "fetched_at": "2026-11-24T11:14:57+08:00",
-  "content_hash": "sha256:d5730466cf242390a8748e5fc354cbd1cb86f90ad0ba4d58b5c4dc2cec776501",
+  "report_date": "2026-12-12T00:00:00.000+00:00",
+  "fetched_at": "2026-12-15T21:15:28+08:00",
+  "content_hash": "sha256:500cfd8d1bc3b206ff36187a51fd980f159a28a6f12241282714459adc3583ed",
   "bundle": {
     "company": {
       "stock_code": "601318",
@@ -14,13 +14,13 @@
       "sign": 4
     },
     "head_strip": {
-      "report_date": "2026-11-21T00:00:00.000+00:00",
+      "report_date": "2026-12-12T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.38
+          "value": 0.41
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-21T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.38
+          "value": 0.41
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-21T00:00:00.000+00:00"
+          "value": "2026-12-12T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": null,
         "F020N": 10660065083,
         "F021N": 10660065083,
-        "F005N": 0.38,
-        "ENDDATE": "2026-11-21T00:00:00.000+00:00"
+        "F005N": 0.41,
+        "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
