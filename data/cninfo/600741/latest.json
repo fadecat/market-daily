@@ -2,8 +2,8 @@
   "stock_code": "600741",
   "stock_name": "华域汽车",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:094ae0fef69d106664c82130f35c31962dcf6b8c961a168a0fea3c3f350481ab",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:d67afd7602fa9216d23e4353abbd685b257eb44103bd54a6a57ba104dcb063f6",
   "bundle": {
     "company": {
       "stock_code": "600741",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 3152723984
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 3152723984
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 3152723984
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 3152723984
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 63.635,
         "F115N": 781115081.73,
         "F111N": 51557284428.88,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 3152723984,
+        "F021N": 3152723984,
         "F005N": 1.52,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

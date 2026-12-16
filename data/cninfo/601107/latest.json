@@ -2,8 +2,8 @@
   "stock_code": "601107",
   "stock_name": "四川成渝",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:341779fee3065088ef2eea343df77f58377d8354c7f9f718608a2b3ad1e4b8b2",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:28d187a041a65d7bde8030a95bc0bfaa958be7d51f38323bd1283e1f9bf376f9",
   "bundle": {
     "company": {
       "stock_code": "601107",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 2162740000
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 2162740000
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 2162740000
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 2162740000
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 67.092,
         "F115N": null,
         "F111N": 76287024.59,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 2162740000,
+        "F021N": 2162740000,
         "F005N": 0.15,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

@@ -2,8 +2,8 @@
   "stock_code": "600039",
   "stock_name": "四川路桥",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:e652a5d7ce6b86a1ce6f9f3dd9040bcf1b1af7c0869693a8f6a6f9bc72ff117c",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:dab118778a90c054f14f0b66d7ad3c695dc172b956af6c1bfdad35712f5d0f7b",
   "bundle": {
     "company": {
       "stock_code": "600039",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 8695590645
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 8695590645
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 8695590645
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 8695590645
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 78.887,
         "F115N": null,
         "F111N": 31686712214.14,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 8695590645,
+        "F021N": 8695590645,
         "F005N": 10.43,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

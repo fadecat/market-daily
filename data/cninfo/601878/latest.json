@@ -2,8 +2,8 @@
   "stock_code": "601878",
   "stock_name": "浙商证券",
   "report_date": null,
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:2b67df75425c483e0ac63d46a71080aac3a35039f48b0a7e0acfc4b9c1d2a157",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:7973d4ae387419599e580d239f603cec51d59eff487a9ab9be4e46baccf4a717",
   "bundle": {
     "company": {
       "stock_code": "601878",
@@ -26,43 +26,43 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 4535015039
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 4535015039
         },
         {
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": null
+          "value": 80.885
         },
         {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": null
+          "value": 5.9659
         },
         {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": null
+          "value": 7926879253.94
         },
         {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": null
+          "value": 2285840253.72
         },
         {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": null
+          "value": 81314401274.95
         },
         {
           "field": "F111N",
@@ -74,7 +74,7 @@
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": null
+          "value": 682009149.34
         },
         {
           "field": "ENDDATE",
@@ -94,43 +94,43 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 4535015039
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 4535015039
         },
         "负债率": {
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": null
+          "value": 80.885
         },
         "ROE": {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": null
+          "value": 5.9659
         },
         "主营收入": {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": null
+          "value": 7926879253.94
         },
         "净利润": {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": null
+          "value": 2285840253.72
         },
         "货币资金": {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": null
+          "value": 81314401274.95
         },
         "应收款": {
           "field": "F111N",
@@ -142,7 +142,7 @@
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": null
+          "value": 682009149.34
         },
         "报告期": {
           "field": "ENDDATE",
@@ -152,15 +152,15 @@
         }
       },
       "raw": {
-        "F081N": null,
-        "F089N": null,
-        "F102N": null,
-        "F109N": null,
-        "F041N": null,
-        "F115N": null,
+        "F081N": 5.9659,
+        "F089N": 7926879253.94,
+        "F102N": 2285840253.72,
+        "F109N": 81314401274.95,
+        "F041N": 80.885,
+        "F115N": 682009149.34,
         "F111N": null,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 4535015039,
+        "F021N": 4535015039,
         "F005N": null,
         "ENDDATE": null
       }

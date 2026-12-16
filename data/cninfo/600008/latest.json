@@ -2,8 +2,8 @@
   "stock_code": "600008",
   "stock_name": "首创环保",
   "report_date": null,
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:882f2dde117406ea1e00610bfb3d6a649abc080414558d0e761368bcbb332155",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:b831ab53a14051ea758bc7128e69c1558b343a88a72c2e5a08ef21b46de38835",
   "bundle": {
     "company": {
       "stock_code": "600008",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 7340590677
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 7340590677
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 7340590677
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 7340590677
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 62.636,
         "F115N": 364981419.21,
         "F111N": 18678045722.96,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 7340590677,
+        "F021N": 7340590677,
         "F005N": null,
         "ENDDATE": null
       }

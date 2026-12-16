@@ -2,8 +2,8 @@
   "stock_code": "601919",
   "stock_name": "中远海控",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:4b0c39d42042d311fda7e8fd82b6ab20cb9f83883a46b0d84204baed4383e2f7",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:cc3f4f4a3ab19b85b32bb09482fd9e26e86f79a6ef8e2efbaae4685814d22635",
   "bundle": {
     "company": {
       "stock_code": "601919",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 12506738687
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 12506738687
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 12506738687
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 12506738687
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 41.363,
         "F115N": 6071394712.47,
         "F111N": 12677596499.82,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 12506738687,
+        "F021N": 12506738687,
         "F005N": 0.51,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

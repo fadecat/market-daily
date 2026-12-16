@@ -2,8 +2,8 @@
   "stock_code": "600332",
   "stock_name": "白云山",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:f01cd804197ec13a8f99820e93820a5fa9e5f9c00a5239004b574cd05d83301a",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:dbfdfd5317816bb70ef17204f59229da205061643575534d0ca22127cf5c7777",
   "bundle": {
     "company": {
       "stock_code": "600332",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 1405890949
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 1405890949
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 1405890949
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 1405890949
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 52.534,
         "F115N": 919938473.87,
         "F111N": 19866577083.18,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 1405890949,
+        "F021N": 1405890949,
         "F005N": 0.06,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

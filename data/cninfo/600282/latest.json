@@ -2,8 +2,8 @@
   "stock_code": "600282",
   "stock_name": "南钢股份",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-16T15:58:09+08:00",
-  "content_hash": "sha256:47751b97d4ed89beb05fa11a24bae1b17818b9f007e3f000b06889caab36d2be",
+  "fetched_at": "2026-12-17T07:23:36+08:00",
+  "content_hash": "sha256:b7d8c44334be17499f0d9761ff0559a0deac5f6d60ff2120078c878be222833c",
   "bundle": {
     "company": {
       "stock_code": "600282",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 6165091011
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 6165091011
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": null
+          "value": 6165091011
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": null
+          "value": 6165091011
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 58.427,
         "F115N": 369362157.94,
         "F111N": 5107572932.74,
-        "F020N": null,
-        "F021N": null,
+        "F020N": 6165091011,
+        "F021N": 6165091011,
         "F005N": 1.33,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
