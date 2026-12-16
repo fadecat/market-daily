@@ -2,8 +2,8 @@
   "stock_code": "601128",
   "stock_name": "常熟银行",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-14T15:00:29+08:00",
-  "content_hash": "sha256:7bdfbd55679e816eff7797328763779334e96ff32e9d7dda044890697e229523",
+  "fetched_at": "2026-12-16T15:58:09+08:00",
+  "content_hash": "sha256:5d1099d6b9c7ab8789f2aefe0b9f57de51240a8bdacbd1f27485372971cb27ca",
   "bundle": {
     "company": {
       "stock_code": "601128",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 3687277172
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 3687277172
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 3687277172
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 3687277172
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 91.467,
         "F115N": 47948000.0,
         "F111N": null,
-        "F020N": 3687277172,
-        "F021N": 3687277172,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.8,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

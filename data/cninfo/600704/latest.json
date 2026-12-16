@@ -2,8 +2,8 @@
   "stock_code": "600704",
   "stock_name": "物产中大",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-14T15:00:29+08:00",
-  "content_hash": "sha256:b346650c26aabea6dfd889612f6c4feb04033467cd8411df0b1080c9ce6a0091",
+  "fetched_at": "2026-12-16T15:58:09+08:00",
+  "content_hash": "sha256:fb090eb6db87cb9b2bb9e42fde36b86d5561fb46d26d56aeccf8b01bc646574b",
   "bundle": {
     "company": {
       "stock_code": "600704",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5171179890
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5171179890
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5171179890
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5171179890
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 71.968,
         "F115N": 3913656174.61,
         "F111N": 20151910462.15,
-        "F020N": 5171179890,
-        "F021N": 5171179890,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.11,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

@@ -2,8 +2,8 @@
   "stock_code": "600362",
   "stock_name": "江西铜业",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-14T15:00:29+08:00",
-  "content_hash": "sha256:7e672601f64fa33c6dc145dff16871e912cf9bc7f32ef9371993cb244664ab18",
+  "fetched_at": "2026-12-16T15:58:09+08:00",
+  "content_hash": "sha256:c121bb13bb3149f513589fd8651a0e26bfb2c5261adc4528317468aa891472a4",
   "bundle": {
     "company": {
       "stock_code": "600362",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2075247405
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2075247405
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 2075247405
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 2075247405
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 61.991,
         "F115N": 1318169298.0,
         "F111N": 8865663925.0,
-        "F020N": 2075247405,
-        "F021N": 2075247405,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.04,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

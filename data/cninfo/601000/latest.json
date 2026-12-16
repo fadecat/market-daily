@@ -2,8 +2,8 @@
   "stock_code": "601000",
   "stock_name": "唐山港",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-14T15:00:29+08:00",
-  "content_hash": "sha256:60daac87fa29d24df8cb3c109e93883cec8aa200e80881ab6552089700d02de9",
+  "fetched_at": "2026-12-16T15:58:09+08:00",
+  "content_hash": "sha256:eb4168146d73b36e0f907832d1bdad57e1afee292d56a62c334d2723eeaae8db",
   "bundle": {
     "company": {
       "stock_code": "601000",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5925928614
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5925928614
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5925928614
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5925928614
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 9.837,
         "F115N": null,
         "F111N": 286433611.0,
-        "F020N": 5925928614,
-        "F021N": 5925928614,
+        "F020N": null,
+        "F021N": null,
         "F005N": 1.43,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }

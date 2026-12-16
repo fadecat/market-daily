@@ -2,8 +2,8 @@
   "stock_code": "600096",
   "stock_name": "云天化",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-14T15:00:29+08:00",
-  "content_hash": "sha256:f1fd3bcc590119ef3a9fda5c98df43190b1f9fd4ec4a20cfe8ec0e197b4df159",
+  "fetched_at": "2026-12-16T15:58:09+08:00",
+  "content_hash": "sha256:0677ceb32e12d49cb2ff809b8811f28eff0e0d1026d869a206ec1e96fe62429a",
   "bundle": {
     "company": {
       "stock_code": "600096",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 1822990731
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 1822990731
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 1822990731
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 1822990731
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 47.575,
         "F115N": 86713377.25,
         "F111N": 480755451.93,
-        "F020N": 1822990731,
-        "F021N": 1822990731,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.44,
         "ENDDATE": "2026-12-12T00:00:00.000+00:00"
       }
