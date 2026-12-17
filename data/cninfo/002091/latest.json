@@ -2,8 +2,8 @@
   "stock_code": "002091",
   "stock_name": "江苏国泰",
   "report_date": "2026-12-12T00:00:00.000+00:00",
-  "fetched_at": "2026-12-17T07:23:36+08:00",
-  "content_hash": "sha256:fdbb126644b611510328afe3a95fe735bc98ef630a2716817ab5c444fb12cb07",
+  "fetched_at": "2026-12-18T05:06:09+08:00",
+  "content_hash": "sha256:1ed514d64ae261295fd55353745b2ed827be3b661d16dd0c5a103f8d79138910",
   "bundle": {
     "company": {
       "stock_code": "002091",
@@ -38,43 +38,43 @@
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": null
+          "value": 51.568
         },
         {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": null
+          "value": 4.6685
         },
         {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": null
+          "value": 32446275087.37
         },
         {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": null
+          "value": 767147936.81
         },
         {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": null
+          "value": 11788052400.99
         },
         {
           "field": "F111N",
           "label": "应收款",
           "unit": "元",
-          "value": null
+          "value": 8796088779.12
         },
         {
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": null
+          "value": 4088228.44
         },
         {
           "field": "ENDDATE",
@@ -106,43 +106,43 @@
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": null
+          "value": 51.568
         },
         "ROE": {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": null
+          "value": 4.6685
         },
         "主营收入": {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": null
+          "value": 32446275087.37
         },
         "净利润": {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": null
+          "value": 767147936.81
         },
         "货币资金": {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": null
+          "value": 11788052400.99
         },
         "应收款": {
           "field": "F111N",
           "label": "应收款",
           "unit": "元",
-          "value": null
+          "value": 8796088779.12
         },
         "商誉": {
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": null
+          "value": 4088228.44
         },
         "报告期": {
           "field": "ENDDATE",
@@ -152,13 +152,13 @@
         }
       },
       "raw": {
-        "F081N": null,
-        "F089N": null,
-        "F102N": null,
-        "F109N": null,
-        "F041N": null,
-        "F115N": null,
-        "F111N": null,
+        "F081N": 4.6685,
+        "F089N": 32446275087.37,
+        "F102N": 767147936.81,
+        "F109N": 11788052400.99,
+        "F041N": 51.568,
+        "F115N": 4088228.44,
+        "F111N": 8796088779.12,
         "F020N": 1627732642,
         "F021N": 1602376979,
         "F005N": 1.39,
