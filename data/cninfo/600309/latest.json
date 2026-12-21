@@ -1,9 +1,9 @@
 {
   "stock_code": "600309",
   "stock_name": "万华化学",
-  "report_date": "2026-12-05T00:00:00.000+00:00",
-  "fetched_at": "2026-12-08T13:37:13+08:00",
-  "content_hash": "sha256:e57fe84262d4b7b0a0dbf01ba904f78dd5e806e082b9ff76d0876947a01e096d",
+  "report_date": "2026-12-19T00:00:00.000+00:00",
+  "fetched_at": "2026-12-21T12:55:42+08:00",
+  "content_hash": "sha256:7ff43d7f803dd80235763ab064fea0e8ac83bee49a2d8fb92094f09076fb58ae",
   "bundle": {
     "company": {
       "stock_code": "600309",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-05T00:00:00.000+00:00",
+      "report_date": "2026-12-19T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 3.94
+          "value": 3.95
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 3.94
+          "value": 3.95
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-05T00:00:00.000+00:00"
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 18286628470.03,
         "F020N": 3130471626,
         "F021N": 3130471626,
-        "F005N": 3.94,
-        "ENDDATE": "2026-12-05T00:00:00.000+00:00"
+        "F005N": 3.95,
+        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
