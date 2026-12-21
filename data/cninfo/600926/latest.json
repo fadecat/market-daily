@@ -1,9 +1,9 @@
 {
   "stock_code": "600926",
   "stock_name": "杭州银行",
-  "report_date": "2026-11-28T00:00:00.000+00:00",
-  "fetched_at": "2026-12-01T15:37:37+08:00",
-  "content_hash": "sha256:7019ad3ae02117fb3bd278c37619d29bbecfd2cda965494ee7ddf1eabf9ea67b",
+  "report_date": "2026-12-19T00:00:00.000+00:00",
+  "fetched_at": "2026-12-21T20:47:41+08:00",
+  "content_hash": "sha256:342c00533e8ae37509b4a6cc5340b87519392de4b29d712edccb16b2e97cd956",
   "bundle": {
     "company": {
       "stock_code": "600926",
@@ -14,13 +14,13 @@
       "sign": 2
     },
     "head_strip": {
-      "report_date": "2026-11-28T00:00:00.000+00:00",
+      "report_date": "2026-12-19T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.73
+          "value": 0.77
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-28T00:00:00.000+00:00"
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.73
+          "value": 0.77
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-11-28T00:00:00.000+00:00"
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": null,
         "F020N": 7249002548,
         "F021N": 7249002548,
-        "F005N": 0.73,
-        "ENDDATE": "2026-11-28T00:00:00.000+00:00"
+        "F005N": 0.77,
+        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
