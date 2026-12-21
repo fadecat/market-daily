@@ -1,9 +1,9 @@
 {
   "stock_code": "600741",
   "stock_name": "华域汽车",
-  "report_date": null,
-  "fetched_at": "2026-12-21T08:20:45+08:00",
-  "content_hash": "sha256:6b20b00bfcaaab8a14caf74d1f06cb3135edd1273961debf59ece75695fb4fbb",
+  "report_date": "2026-12-19T00:00:00.000+00:00",
+  "fetched_at": "2026-12-22T07:30:48+08:00",
+  "content_hash": "sha256:7a7dbdcce8c386b3416476b0733f9b2e9ef284bae11a0b0edaadfe4d6c00a20c",
   "bundle": {
     "company": {
       "stock_code": "600741",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-19T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.57
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 1.57
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 51557284428.88,
         "F020N": 3152723984,
         "F021N": 3152723984,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 1.57,
+        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

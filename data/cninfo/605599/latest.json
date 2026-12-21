@@ -1,9 +1,9 @@
 {
   "stock_code": "605599",
   "stock_name": "菜百股份",
-  "report_date": null,
-  "fetched_at": "2026-12-21T04:31:51+08:00",
-  "content_hash": "sha256:70c141b5323e122481800d8e570122e66a3791407bde5ff0a160d16b36aa2d40",
+  "report_date": "2026-12-19T00:00:00.000+00:00",
+  "fetched_at": "2026-12-22T07:30:48+08:00",
+  "content_hash": "sha256:fc16b30e8d64d8042b2e4b3466bc3a0b986d15ba48b55506c4c01d49a1481a04",
   "bundle": {
     "company": {
       "stock_code": "605599",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-19T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 8.68
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 8.68
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 145356855.61,
         "F020N": 777777800,
         "F021N": 777777800,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 8.68,
+        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
