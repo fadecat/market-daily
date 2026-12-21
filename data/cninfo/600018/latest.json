@@ -1,9 +1,9 @@
 {
   "stock_code": "600018",
   "stock_name": "上港集团",
-  "report_date": null,
-  "fetched_at": "2026-12-17T07:23:36+08:00",
-  "content_hash": "sha256:ab6addd1f5b2b94b8168b4d35d85ea0f69c340d97c786b77743a07bc6e47aa8e",
+  "report_date": "2026-12-19T00:00:00.000+00:00",
+  "fetched_at": "2026-12-21T09:10:36+08:00",
+  "content_hash": "sha256:e89e78f31cc0b674ddb5a978176697334c19d6f6015b7c1ea6b1bd01dd4bface",
   "bundle": {
     "company": {
       "stock_code": "600018",
@@ -14,13 +14,13 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": null,
+      "report_date": "2026-12-19T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.01
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": null
+          "value": 0.01
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": null
+          "value": "2026-12-19T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": 5575918830.72,
         "F020N": 23279933678,
         "F021N": 23278320278,
-        "F005N": null,
-        "ENDDATE": null
+        "F005N": 0.01,
+        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
