@@ -2,8 +2,8 @@
   "stock_code": "601600",
   "stock_name": "中国铝业",
   "report_date": null,
-  "fetched_at": "2026-12-17T07:23:36+08:00",
-  "content_hash": "sha256:4a5e5c761745a509fe509e1e622be2d70ae54529dff3ace69b79242215b9bce3",
+  "fetched_at": "2026-12-23T21:27:58+08:00",
+  "content_hash": "sha256:fd77fc77f830df61446689e68856b01751c6b8af68eeeaced1f5766784ec8e19",
   "bundle": {
     "company": {
       "stock_code": "601600",
@@ -32,7 +32,7 @@
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 13203339905
+          "value": 13210761279
         },
         {
           "field": "F041N",
@@ -100,7 +100,7 @@
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 13203339905
+          "value": 13210761279
         },
         "负债率": {
           "field": "F041N",
@@ -160,7 +160,7 @@
         "F115N": 3494894000.0,
         "F111N": 9208668000.0,
         "F020N": 13210792779,
-        "F021N": 13203339905,
+        "F021N": 13210761279,
         "F005N": null,
         "ENDDATE": null
       }
