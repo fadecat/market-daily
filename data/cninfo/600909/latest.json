@@ -1,0 +1,3558 @@
+{
+  "stock_code": "600909",
+  "stock_name": "华安证券",
+  "report_date": null,
+  "fetched_at": "2026-12-24T10:27:19+08:00",
+  "content_hash": "sha256:a955b3e4c6971641ec5eec96ce7f4e1235a501258bb0ea1cc3dabb54bf164612",
+  "bundle": {
+    "company": {
+      "stock_code": "600909",
+      "sec_name": "华安证券",
+      "org_name": "华安证券股份有限公司",
+      "org_short_name": "hazq",
+      "market_code": "012001",
+      "sign": 3
+    },
+    "head_strip": {
+      "report_date": null,
+      "fields": [
+        {
+          "field": "F005N",
+          "label": "质押率",
+          "unit": "percent",
+          "value": null
+        },
+        {
+          "field": "F020N",
+          "label": "总股本",
+          "unit": "股",
+          "value": 5024209278
+        },
+        {
+          "field": "F021N",
+          "label": "流通股本",
+          "unit": "股",
+          "value": 5024209278
+        },
+        {
+          "field": "F041N",
+          "label": "负债率",
+          "unit": "percent",
+          "value": 75.283
+        },
+        {
+          "field": "F081N",
+          "label": "ROE",
+          "unit": "percent",
+          "value": 16.764
+        },
+        {
+          "field": "F089N",
+          "label": "主营收入",
+          "unit": "元",
+          "value": 8763323502.84
+        },
+        {
+          "field": "F102N",
+          "label": "净利润",
+          "unit": "元",
+          "value": 5076580714.29
+        },
+        {
+          "field": "F109N",
+          "label": "货币资金",
+          "unit": "元",
+          "value": 31274719762.06
+        },
+        {
+          "field": "F111N",
+          "label": "应收款",
+          "unit": "元",
+          "value": null
+        },
+        {
+          "field": "F115N",
+          "label": "商誉",
+          "unit": "元",
+          "value": 3829390.1
+        },
+        {
+          "field": "ENDDATE",
+          "label": "报告期",
+          "unit": "date",
+          "value": null
+        }
+      ],
+      "by_label": {
+        "质押率": {
+          "field": "F005N",
+          "label": "质押率",
+          "unit": "percent",
+          "value": null
+        },
+        "总股本": {
+          "field": "F020N",
+          "label": "总股本",
+          "unit": "股",
+          "value": 5024209278
+        },
+        "流通股本": {
+          "field": "F021N",
+          "label": "流通股本",
+          "unit": "股",
+          "value": 5024209278
+        },
+        "负债率": {
+          "field": "F041N",
+          "label": "负债率",
+          "unit": "percent",
+          "value": 75.283
+        },
+        "ROE": {
+          "field": "F081N",
+          "label": "ROE",
+          "unit": "percent",
+          "value": 16.764
+        },
+        "主营收入": {
+          "field": "F089N",
+          "label": "主营收入",
+          "unit": "元",
+          "value": 8763323502.84
+        },
+        "净利润": {
+          "field": "F102N",
+          "label": "净利润",
+          "unit": "元",
+          "value": 5076580714.29
+        },
+        "货币资金": {
+          "field": "F109N",
+          "label": "货币资金",
+          "unit": "元",
+          "value": 31274719762.06
+        },
+        "应收款": {
+          "field": "F111N",
+          "label": "应收款",
+          "unit": "元",
+          "value": null
+        },
+        "商誉": {
+          "field": "F115N",
+          "label": "商誉",
+          "unit": "元",
+          "value": 3829390.1
+        },
+        "报告期": {
+          "field": "ENDDATE",
+          "label": "报告期",
+          "unit": "date",
+          "value": null
+        }
+      },
+      "raw": {
+        "F081N": 16.764,
+        "F089N": 8763323502.84,
+        "F102N": 5076580714.29,
+        "F109N": 31274719762.06,
+        "F041N": 75.283,
+        "F115N": 3829390.1,
+        "F111N": null,
+        "F020N": 5024209278,
+        "F021N": 5024209278,
+        "F005N": null,
+        "ENDDATE": null
+      }
+    },
+    "main_indicators": {
+      "label": "主要财务指标",
+      "periods": [
+        "2026-09-30",
+        "2026-06-30",
+        "2026-03-31",
+        "2025-12-31",
+        "2025-09-30",
+        "2025-06-30",
+        "2025-03-31",
+        "2024-12-31",
+        "2024-09-30",
+        "2024-06-30",
+        "2024-03-31",
+        "2023-12-31",
+        "2023-09-30",
+        "2023-06-30",
+        "2023-03-31",
+        "2022-12-31",
+        "2022-09-30",
+        "2022-06-30",
+        "2022-03-31",
+        "2021-12-31"
+      ],
+      "entries": [
+        {
+          "report_date": "2026-09-30",
+          "bucket": "three",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 6.0273
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 6.0273
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 6.0273,
+            "F029N": null,
+            "F017N": 57.93,
+            "ENDDATE": "2026-09-30",
+            "F016N": 4.433,
+            "F004N": 1.03,
+            "F025N": 0.077,
+            "F058N": 178.525,
+            "F026N": 6.366,
+            "F067N": 18.37,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 15.514,
+            "F043N": null,
+            "F011N": 76.57,
+            "F054N": 27.156,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": 112.216,
+            "F041N": 75.283,
+            "F053N": 169.561,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2026-06-30",
+          "bucket": "middle",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.4368
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.4368
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 5.4368,
+            "F029N": null,
+            "F017N": 52.328,
+            "ENDDATE": "2026-06-30",
+            "F016N": 1.863,
+            "F004N": 0.43,
+            "F025N": 0.036,
+            "F058N": 106.228,
+            "F026N": 2.92,
+            "F067N": 8.08,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 11.76,
+            "F043N": null,
+            "F011N": 68.92,
+            "F054N": 14.698,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": 65.278,
+            "F041N": 76.95,
+            "F053N": 102.549,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2026-03-31",
+          "bucket": "one",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.2505
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.2505
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 5.2505,
+            "F029N": null,
+            "F017N": 44.574,
+            "ENDDATE": "2026-03-31",
+            "F016N": 0.398,
+            "F004N": 0.09,
+            "F025N": 0.009,
+            "F058N": -23.194,
+            "F026N": 0.704,
+            "F067N": 1.79,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 4.936,
+            "F043N": null,
+            "F011N": 55.445,
+            "F054N": 10.768,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": -21.61,
+            "F041N": 76.282,
+            "F053N": -17.401,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2025-12-31",
+          "bucket": "year",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.0415
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 5.0415
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 5.0415,
+            "F029N": null,
+            "F017N": 41.597,
+            "ENDDATE": "2025-12-31",
+            "F016N": 2.015,
+            "F004N": 0.45,
+            "F025N": 0.048,
+            "F058N": 48.655,
+            "F026N": 3.674,
+            "F067N": 9.11,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 3.172,
+            "F043N": null,
+            "F011N": 51.854,
+            "F054N": 6.077,
+            "F010N": 1.6843,
+            "F022N": null,
+            "F052N": 31.109,
+            "F041N": 77.523,
+            "F053N": 41.924,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2025-09-30",
+          "bucket": "three",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.9939
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.9939
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.9939,
+            "F029N": null,
+            "F017N": 42.576,
+            "ENDDATE": "2025-09-30",
+            "F016N": 1.796,
+            "F004N": 0.4,
+            "F025N": 0.042,
+            "F058N": 90.027,
+            "F026N": 3.268,
+            "F067N": 8.16,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 3.534,
+            "F043N": null,
+            "F011N": 54.464,
+            "F054N": 5.459,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 67.321,
+            "F041N": 77.729,
+            "F053N": 64.71,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2025-06-30",
+          "bucket": "middle",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.872
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.872
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.872,
+            "F029N": null,
+            "F017N": 36.868,
+            "ENDDATE": "2025-06-30",
+            "F016N": 1.009,
+            "F004N": 0.22,
+            "F025N": 0.027,
+            "F058N": 72.685,
+            "F026N": 2.067,
+            "F067N": 4.52,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -0.87,
+            "F043N": null,
+            "F011N": 47.692,
+            "F054N": 2.918,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 43.091,
+            "F041N": 77.304,
+            "F053N": 44.938,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2025-03-31",
+          "bucket": "one",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.8151
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.8151
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.8151,
+            "F029N": null,
+            "F017N": 36.655,
+            "ENDDATE": "2025-03-31",
+            "F016N": 0.512,
+            "F004N": 0.11,
+            "F025N": 0.014,
+            "F058N": 120.642,
+            "F026N": 1.047,
+            "F067N": 2.32,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -1.038,
+            "F043N": null,
+            "F011N": 49.033,
+            "F054N": 1.732,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 72.024,
+            "F041N": 77.527,
+            "F053N": 87.787,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2024-12-31",
+          "bucket": "year",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.7125
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.7125
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.7125,
+            "F029N": null,
+            "F017N": 32.698,
+            "ENDDATE": "2024-12-31",
+            "F016N": 1.627,
+            "F004N": 0.32,
+            "F025N": 0.05,
+            "F058N": 15.189,
+            "F026N": 3.291,
+            "F067N": 6.81,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 29.484,
+            "F043N": null,
+            "F011N": 38.914,
+            "F054N": 6.498,
+            "F010N": 1.6984,
+            "F022N": null,
+            "F052N": 24.403,
+            "F041N": 78.137,
+            "F053N": 16.564,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2024-09-30",
+          "bucket": "three",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.5962
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.5962
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.5962,
+            "F029N": null,
+            "F017N": 35.987,
+            "ENDDATE": "2024-09-30",
+            "F016N": 1.336,
+            "F004N": 0.24,
+            "F025N": 0.037,
+            "F058N": 11.037,
+            "F026N": 2.317,
+            "F067N": 5.3,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 15.143,
+            "F043N": null,
+            "F011N": 39.902,
+            "F054N": 4.402,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 16.791,
+            "F041N": 75.905,
+            "F053N": 19.179,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2024-06-30",
+          "bucket": "middle",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.4922
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.4922
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.4922,
+            "F029N": null,
+            "F017N": 36.398,
+            "ENDDATE": "2024-06-30",
+            "F016N": 0.871,
+            "F004N": 0.15,
+            "F025N": 0.024,
+            "F058N": -5.232,
+            "F026N": 1.419,
+            "F067N": 3.33,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 6.09,
+            "F043N": null,
+            "F011N": 39.518,
+            "F054N": 2.084,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 2.952,
+            "F041N": 74.434,
+            "F053N": 8.648,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2024-03-31",
+          "bucket": "one",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.5625
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.5625
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.5625,
+            "F029N": null,
+            "F017N": 33.578,
+            "ENDDATE": "2024-03-31",
+            "F016N": 0.342,
+            "F004N": 0.06,
+            "F025N": 0.01,
+            "F058N": -32.816,
+            "F026N": 0.597,
+            "F067N": 1.31,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 5.229,
+            "F043N": null,
+            "F011N": 38.229,
+            "F054N": 1.669,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -19.572,
+            "F041N": 74.32,
+            "F053N": -23.293,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2023-12-31",
+          "bucket": "year",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.3987
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.3987
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.3987,
+            "F029N": null,
+            "F017N": 34.897,
+            "ENDDATE": "2023-12-31",
+            "F016N": 1.661,
+            "F004N": 0.27,
+            "F025N": 0.048,
+            "F058N": 11.178,
+            "F026N": 3.656,
+            "F067N": 6.2,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 7.6,
+            "F043N": null,
+            "F011N": 42.027,
+            "F054N": 4.748,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 15.595,
+            "F041N": 73.417,
+            "F053N": 7.78,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2023-09-30",
+          "bucket": "three",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.3261
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.3261
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.3261,
+            "F029N": null,
+            "F017N": 35.266,
+            "ENDDATE": "2023-09-30",
+            "F016N": 1.262,
+            "F004N": 0.2,
+            "F025N": 0.036,
+            "F058N": 2.152,
+            "F026N": 4.45,
+            "F067N": 4.69,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 5.703,
+            "F043N": null,
+            "F011N": 41.97,
+            "F054N": 3.049,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 13.322,
+            "F041N": 73.362,
+            "F053N": 0.235,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2023-06-30",
+          "bucket": "middle",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.2708
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.2708
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.2708,
+            "F029N": null,
+            "F017N": 34.49,
+            "ENDDATE": "2023-06-30",
+            "F016N": 0.849,
+            "F004N": 0.14,
+            "F025N": 0.025,
+            "F058N": -3.372,
+            "F026N": 3.173,
+            "F067N": 3.21,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 9.518,
+            "F043N": null,
+            "F011N": 42.931,
+            "F054N": 1.758,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 15.63,
+            "F041N": 74.575,
+            "F053N": -9.156,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2023-03-31",
+          "bucket": "one",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.2813
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.2813
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.2813,
+            "F029N": null,
+            "F017N": 35.207,
+            "ENDDATE": "2023-03-31",
+            "F016N": 0.469,
+            "F004N": 0.08,
+            "F025N": 0.013,
+            "F058N": 375.359,
+            "F026N": 1.712,
+            "F067N": 1.79,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 10.055,
+            "F043N": null,
+            "F011N": 45.765,
+            "F054N": 2.004,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 97.727,
+            "F041N": 74.608,
+            "F053N": 242.383,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2022-12-31",
+          "bucket": "year",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1955
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1955
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.1955,
+            "F029N": null,
+            "F017N": 37.395,
+            "ENDDATE": "2022-12-31",
+            "F016N": 1.601,
+            "F004N": 0.25,
+            "F025N": 0.043,
+            "F058N": -23.08,
+            "F026N": 5.151,
+            "F067N": 5.98,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 0.337,
+            "F043N": null,
+            "F011N": 43.692,
+            "F054N": 3.324,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -9.312,
+            "F041N": 72.646,
+            "F053N": -17.045,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2022-09-30",
+          "bucket": "three",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1521
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1521
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.1521,
+            "F029N": null,
+            "F017N": 39.87,
+            "ENDDATE": "2022-09-30",
+            "F016N": 1.318,
+            "F004N": 0.2,
+            "F025N": 0.033,
+            "F058N": -9.635,
+            "F026N": 3.945,
+            "F067N": 4.85,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -2.716,
+            "F043N": null,
+            "F011N": 46.559,
+            "F054N": 2.278,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 6.117,
+            "F041N": 72.06,
+            "F053N": -1.115,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2022-06-30",
+          "bucket": "middle",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1114
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.1114
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.1114,
+            "F029N": null,
+            "F017N": 43.9,
+            "ENDDATE": "2022-06-30",
+            "F016N": 0.979,
+            "F004N": 0.15,
+            "F025N": 0.022,
+            "F058N": 5.396,
+            "F026N": 2.691,
+            "F067N": 3.66,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 0.822,
+            "F043N": null,
+            "F011N": 51.373,
+            "F054N": 1.297,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 9.891,
+            "F041N": 73.276,
+            "F053N": 17.867,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2022-03-31",
+          "bucket": "one",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.0775
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.0775
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.0775,
+            "F029N": null,
+            "F017N": 20.332,
+            "ENDDATE": "2022-03-31",
+            "F016N": 0.143,
+            "F004N": 0.02,
+            "F025N": 0.007,
+            "F058N": -56.128,
+            "F026N": 0.848,
+            "F067N": 0.54,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 2.645,
+            "F043N": null,
+            "F011N": 19.036,
+            "F054N": 0.479,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -15.087,
+            "F041N": 73.924,
+            "F053N": -40.098,
+            "F042N": null
+          }
+        },
+        {
+          "report_date": "2021-12-31",
+          "bucket": "year",
+          "fields": [
+            {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.0576
+            },
+            {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          ],
+          "by_label": {
+            "每股净资产": {
+              "field": "F008N",
+              "label": "每股净资产",
+              "unit": "元",
+              "value": 4.0576
+            },
+            "ROE": {
+              "field": "F078N",
+              "label": "ROE",
+              "unit": "percent",
+              "value": null
+            }
+          },
+          "raw": {
+            "F008N": 4.0576,
+            "F029N": null,
+            "F017N": 40.881,
+            "ENDDATE": "2021-12-31",
+            "F016N": 2.154,
+            "F004N": 0.33,
+            "F025N": 0.053,
+            "F058N": 9.065,
+            "F026N": 5.629,
+            "F067N": 8.39,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 25.638,
+            "F043N": null,
+            "F011N": 51.512,
+            "F054N": 33.922,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 3.781,
+            "F041N": 73.324,
+            "F053N": 12.317,
+            "F042N": null
+          }
+        }
+      ],
+      "latest_report": {
+        "report_date": "2026-09-30",
+        "bucket": "three",
+        "fields": [
+          {
+            "field": "F008N",
+            "label": "每股净资产",
+            "unit": "元",
+            "value": 6.0273
+          },
+          {
+            "field": "F078N",
+            "label": "ROE",
+            "unit": "percent",
+            "value": null
+          }
+        ],
+        "by_label": {
+          "每股净资产": {
+            "field": "F008N",
+            "label": "每股净资产",
+            "unit": "元",
+            "value": 6.0273
+          },
+          "ROE": {
+            "field": "F078N",
+            "label": "ROE",
+            "unit": "percent",
+            "value": null
+          }
+        },
+        "raw": {
+          "F008N": 6.0273,
+          "F029N": null,
+          "F017N": 57.93,
+          "ENDDATE": "2026-09-30",
+          "F016N": 4.433,
+          "F004N": 1.03,
+          "F025N": 0.077,
+          "F058N": 178.525,
+          "F026N": 6.366,
+          "F067N": 18.37,
+          "F023N": null,
+          "F078N": null,
+          "F056N": 15.514,
+          "F043N": null,
+          "F011N": 76.57,
+          "F054N": 27.156,
+          "F010N": 1.9706,
+          "F022N": null,
+          "F052N": 112.216,
+          "F041N": 75.283,
+          "F053N": 169.561,
+          "F042N": null
+        }
+      },
+      "raw": {
+        "year": [
+          {
+            "F008N": 5.0415,
+            "F029N": null,
+            "F017N": 41.597,
+            "ENDDATE": "2025-12-31",
+            "F016N": 2.015,
+            "F004N": 0.45,
+            "F025N": 0.048,
+            "F058N": 48.655,
+            "F026N": 3.674,
+            "F067N": 9.11,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 3.172,
+            "F043N": null,
+            "F011N": 51.854,
+            "F054N": 6.077,
+            "F010N": 1.6843,
+            "F022N": null,
+            "F052N": 31.109,
+            "F041N": 77.523,
+            "F053N": 41.924,
+            "F042N": null
+          },
+          {
+            "F008N": 4.7125,
+            "F029N": null,
+            "F017N": 32.698,
+            "ENDDATE": "2024-12-31",
+            "F016N": 1.627,
+            "F004N": 0.32,
+            "F025N": 0.05,
+            "F058N": 15.189,
+            "F026N": 3.291,
+            "F067N": 6.81,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 29.484,
+            "F043N": null,
+            "F011N": 38.914,
+            "F054N": 6.498,
+            "F010N": 1.6984,
+            "F022N": null,
+            "F052N": 24.403,
+            "F041N": 78.137,
+            "F053N": 16.564,
+            "F042N": null
+          },
+          {
+            "F008N": 4.3987,
+            "F029N": null,
+            "F017N": 34.897,
+            "ENDDATE": "2023-12-31",
+            "F016N": 1.661,
+            "F004N": 0.27,
+            "F025N": 0.048,
+            "F058N": 11.178,
+            "F026N": 3.656,
+            "F067N": 6.2,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 7.6,
+            "F043N": null,
+            "F011N": 42.027,
+            "F054N": 4.748,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 15.595,
+            "F041N": 73.417,
+            "F053N": 7.78,
+            "F042N": null
+          },
+          {
+            "F008N": 4.1955,
+            "F029N": null,
+            "F017N": 37.395,
+            "ENDDATE": "2022-12-31",
+            "F016N": 1.601,
+            "F004N": 0.25,
+            "F025N": 0.043,
+            "F058N": -23.08,
+            "F026N": 5.151,
+            "F067N": 5.98,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 0.337,
+            "F043N": null,
+            "F011N": 43.692,
+            "F054N": 3.324,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -9.312,
+            "F041N": 72.646,
+            "F053N": -17.045,
+            "F042N": null
+          },
+          {
+            "F008N": 4.0576,
+            "F029N": null,
+            "F017N": 40.881,
+            "ENDDATE": "2021-12-31",
+            "F016N": 2.154,
+            "F004N": 0.33,
+            "F025N": 0.053,
+            "F058N": 9.065,
+            "F026N": 5.629,
+            "F067N": 8.39,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 25.638,
+            "F043N": null,
+            "F011N": 51.512,
+            "F054N": 33.922,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 3.781,
+            "F041N": 73.324,
+            "F053N": 12.317,
+            "F042N": null
+          }
+        ],
+        "middle": [
+          {
+            "F008N": 5.4368,
+            "F029N": null,
+            "F017N": 52.328,
+            "ENDDATE": "2026-06-30",
+            "F016N": 1.863,
+            "F004N": 0.43,
+            "F025N": 0.036,
+            "F058N": 106.228,
+            "F026N": 2.92,
+            "F067N": 8.08,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 11.76,
+            "F043N": null,
+            "F011N": 68.92,
+            "F054N": 14.698,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": 65.278,
+            "F041N": 76.95,
+            "F053N": 102.549,
+            "F042N": null
+          },
+          {
+            "F008N": 4.872,
+            "F029N": null,
+            "F017N": 36.868,
+            "ENDDATE": "2025-06-30",
+            "F016N": 1.009,
+            "F004N": 0.22,
+            "F025N": 0.027,
+            "F058N": 72.685,
+            "F026N": 2.067,
+            "F067N": 4.52,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -0.87,
+            "F043N": null,
+            "F011N": 47.692,
+            "F054N": 2.918,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 43.091,
+            "F041N": 77.304,
+            "F053N": 44.938,
+            "F042N": null
+          },
+          {
+            "F008N": 4.4922,
+            "F029N": null,
+            "F017N": 36.398,
+            "ENDDATE": "2024-06-30",
+            "F016N": 0.871,
+            "F004N": 0.15,
+            "F025N": 0.024,
+            "F058N": -5.232,
+            "F026N": 1.419,
+            "F067N": 3.33,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 6.09,
+            "F043N": null,
+            "F011N": 39.518,
+            "F054N": 2.084,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 2.952,
+            "F041N": 74.434,
+            "F053N": 8.648,
+            "F042N": null
+          },
+          {
+            "F008N": 4.2708,
+            "F029N": null,
+            "F017N": 34.49,
+            "ENDDATE": "2023-06-30",
+            "F016N": 0.849,
+            "F004N": 0.14,
+            "F025N": 0.025,
+            "F058N": -3.372,
+            "F026N": 3.173,
+            "F067N": 3.21,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 9.518,
+            "F043N": null,
+            "F011N": 42.931,
+            "F054N": 1.758,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 15.63,
+            "F041N": 74.575,
+            "F053N": -9.156,
+            "F042N": null
+          },
+          {
+            "F008N": 4.1114,
+            "F029N": null,
+            "F017N": 43.9,
+            "ENDDATE": "2022-06-30",
+            "F016N": 0.979,
+            "F004N": 0.15,
+            "F025N": 0.022,
+            "F058N": 5.396,
+            "F026N": 2.691,
+            "F067N": 3.66,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 0.822,
+            "F043N": null,
+            "F011N": 51.373,
+            "F054N": 1.297,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 9.891,
+            "F041N": 73.276,
+            "F053N": 17.867,
+            "F042N": null
+          }
+        ],
+        "one": [
+          {
+            "F008N": 5.2505,
+            "F029N": null,
+            "F017N": 44.574,
+            "ENDDATE": "2026-03-31",
+            "F016N": 0.398,
+            "F004N": 0.09,
+            "F025N": 0.009,
+            "F058N": -23.194,
+            "F026N": 0.704,
+            "F067N": 1.79,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 4.936,
+            "F043N": null,
+            "F011N": 55.445,
+            "F054N": 10.768,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": -21.61,
+            "F041N": 76.282,
+            "F053N": -17.401,
+            "F042N": null
+          },
+          {
+            "F008N": 4.8151,
+            "F029N": null,
+            "F017N": 36.655,
+            "ENDDATE": "2025-03-31",
+            "F016N": 0.512,
+            "F004N": 0.11,
+            "F025N": 0.014,
+            "F058N": 120.642,
+            "F026N": 1.047,
+            "F067N": 2.32,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -1.038,
+            "F043N": null,
+            "F011N": 49.033,
+            "F054N": 1.732,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 72.024,
+            "F041N": 77.527,
+            "F053N": 87.787,
+            "F042N": null
+          },
+          {
+            "F008N": 4.5625,
+            "F029N": null,
+            "F017N": 33.578,
+            "ENDDATE": "2024-03-31",
+            "F016N": 0.342,
+            "F004N": 0.06,
+            "F025N": 0.01,
+            "F058N": -32.816,
+            "F026N": 0.597,
+            "F067N": 1.31,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 5.229,
+            "F043N": null,
+            "F011N": 38.229,
+            "F054N": 1.669,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -19.572,
+            "F041N": 74.32,
+            "F053N": -23.293,
+            "F042N": null
+          },
+          {
+            "F008N": 4.2813,
+            "F029N": null,
+            "F017N": 35.207,
+            "ENDDATE": "2023-03-31",
+            "F016N": 0.469,
+            "F004N": 0.08,
+            "F025N": 0.013,
+            "F058N": 375.359,
+            "F026N": 1.712,
+            "F067N": 1.79,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 10.055,
+            "F043N": null,
+            "F011N": 45.765,
+            "F054N": 2.004,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 97.727,
+            "F041N": 74.608,
+            "F053N": 242.383,
+            "F042N": null
+          },
+          {
+            "F008N": 4.0775,
+            "F029N": null,
+            "F017N": 20.332,
+            "ENDDATE": "2022-03-31",
+            "F016N": 0.143,
+            "F004N": 0.02,
+            "F025N": 0.007,
+            "F058N": -56.128,
+            "F026N": 0.848,
+            "F067N": 0.54,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 2.645,
+            "F043N": null,
+            "F011N": 19.036,
+            "F054N": 0.479,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": -15.087,
+            "F041N": 73.924,
+            "F053N": -40.098,
+            "F042N": null
+          }
+        ],
+        "three": [
+          {
+            "F008N": 6.0273,
+            "F029N": null,
+            "F017N": 57.93,
+            "ENDDATE": "2026-09-30",
+            "F016N": 4.433,
+            "F004N": 1.03,
+            "F025N": 0.077,
+            "F058N": 178.525,
+            "F026N": 6.366,
+            "F067N": 18.37,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 15.514,
+            "F043N": null,
+            "F011N": 76.57,
+            "F054N": 27.156,
+            "F010N": 1.9706,
+            "F022N": null,
+            "F052N": 112.216,
+            "F041N": 75.283,
+            "F053N": 169.561,
+            "F042N": null
+          },
+          {
+            "F008N": 4.9939,
+            "F029N": null,
+            "F017N": 42.576,
+            "ENDDATE": "2025-09-30",
+            "F016N": 1.796,
+            "F004N": 0.4,
+            "F025N": 0.042,
+            "F058N": 90.027,
+            "F026N": 3.268,
+            "F067N": 8.16,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 3.534,
+            "F043N": null,
+            "F011N": 54.464,
+            "F054N": 5.459,
+            "F010N": 1.6841,
+            "F022N": null,
+            "F052N": 67.321,
+            "F041N": 77.729,
+            "F053N": 64.71,
+            "F042N": null
+          },
+          {
+            "F008N": 4.5962,
+            "F029N": null,
+            "F017N": 35.987,
+            "ENDDATE": "2024-09-30",
+            "F016N": 1.336,
+            "F004N": 0.24,
+            "F025N": 0.037,
+            "F058N": 11.037,
+            "F026N": 2.317,
+            "F067N": 5.3,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 15.143,
+            "F043N": null,
+            "F011N": 39.902,
+            "F054N": 4.402,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 16.791,
+            "F041N": 75.905,
+            "F053N": 19.179,
+            "F042N": null
+          },
+          {
+            "F008N": 4.3261,
+            "F029N": null,
+            "F017N": 35.266,
+            "ENDDATE": "2023-09-30",
+            "F016N": 1.262,
+            "F004N": 0.2,
+            "F025N": 0.036,
+            "F058N": 2.152,
+            "F026N": 4.45,
+            "F067N": 4.69,
+            "F023N": null,
+            "F078N": null,
+            "F056N": 5.703,
+            "F043N": null,
+            "F011N": 41.97,
+            "F054N": 3.049,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 13.322,
+            "F041N": 73.362,
+            "F053N": 0.235,
+            "F042N": null
+          },
+          {
+            "F008N": 4.1521,
+            "F029N": null,
+            "F017N": 39.87,
+            "ENDDATE": "2022-09-30",
+            "F016N": 1.318,
+            "F004N": 0.2,
+            "F025N": 0.033,
+            "F058N": -9.635,
+            "F026N": 3.945,
+            "F067N": 4.85,
+            "F023N": null,
+            "F078N": null,
+            "F056N": -2.716,
+            "F043N": null,
+            "F011N": 46.559,
+            "F054N": 2.278,
+            "F010N": 1.6983,
+            "F022N": null,
+            "F052N": 6.117,
+            "F041N": 72.06,
+            "F053N": -1.115,
+            "F042N": null
+          }
+        ]
+      }
+    },
+    "income_statement": {
+      "label": "利润表",
+      "unit": "万元",
+      "cumulative": true,
+      "periods": [
+        "2026-09-30",
+        "2026-06-30",
+        "2026-03-31",
+        "2025-12-31",
+        "2025-09-30",
+        "2025-06-30",
+        "2025-03-31",
+        "2024-12-31",
+        "2024-09-30",
+        "2024-06-30",
+        "2024-03-31",
+        "2023-12-31",
+        "2023-09-30",
+        "2023-06-30",
+        "2023-03-31",
+        "2022-12-31",
+        "2022-09-30",
+        "2022-06-30",
+        "2022-03-31",
+        "2021-12-31"
+      ],
+      "rows": [
+        {
+          "name": "营业收入",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 506842.36,
+            "2024-12-31": 454323.9,
+            "2023-12-31": 365203.54,
+            "2022-12-31": 315905.11,
+            "2021-12-31": 348342.04,
+            "2026-09-30": 876332.35,
+            "2025-09-30": 442336.54,
+            "2024-09-30": 317721.71,
+            "2023-09-30": 272043.71,
+            "2022-09-30": 240063.36,
+            "2026-06-30": 400674.59,
+            "2025-06-30": 280768.08,
+            "2024-06-30": 196216.78,
+            "2023-06-30": 190590.37,
+            "2022-06-30": 164828.47,
+            "2026-03-31": 97220.89,
+            "2025-03-31": 143131.24,
+            "2024-03-31": 83204.38,
+            "2023-03-31": 103452.47,
+            "2022-03-31": 52320.76
+          }
+        },
+        {
+          "name": "手续费及佣金净收入",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 238636.89,
+            "2024-12-31": 182876.92,
+            "2023-12-31": 166398.27,
+            "2022-12-31": 174636.3,
+            "2021-12-31": 191832.0,
+            "2026-09-30": 193634.61,
+            "2025-09-30": 171913.64,
+            "2024-09-30": 116688.93,
+            "2023-09-30": 119412.18,
+            "2022-09-30": 129893.52,
+            "2026-06-30": 127048.17,
+            "2025-06-30": 110293.46,
+            "2024-06-30": 79992.45,
+            "2023-06-30": 82053.46,
+            "2022-06-30": 88427.72,
+            "2026-03-31": 68635.31,
+            "2025-03-31": 61094.9,
+            "2024-03-31": 37233.47,
+            "2023-03-31": 34737.69,
+            "2022-03-31": 38212.27
+          }
+        },
+        {
+          "name": "投资收益",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 238346.27,
+            "2024-12-31": 144657.21,
+            "2023-12-31": 82732.61,
+            "2022-12-31": 105213.62,
+            "2021-12-31": 90541.51,
+            "2026-09-30": 126583.16,
+            "2025-09-30": 183003.89,
+            "2024-09-30": 77271.49,
+            "2023-09-30": 57940.63,
+            "2022-09-30": 85240.61,
+            "2026-06-30": 115447.38,
+            "2025-06-30": 115763.1,
+            "2024-06-30": 49540.76,
+            "2023-06-30": 38415.12,
+            "2022-06-30": 57658.55,
+            "2026-03-31": 47776.96,
+            "2025-03-31": 75517.45,
+            "2024-03-31": 19137.8,
+            "2023-03-31": 36251.02,
+            "2022-03-31": 24988.04
+          }
+        },
+        {
+          "name": "营业支出",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 244025.52,
+            "2024-12-31": 277527.71,
+            "2023-12-31": 211719.65,
+            "2022-12-31": 177880.91,
+            "2021-12-31": 168903.72,
+            "2026-09-30": 205328.3,
+            "2025-09-30": 201423.41,
+            "2024-09-30": 190943.38,
+            "2023-09-30": 157867.33,
+            "2022-09-30": 128292.47,
+            "2026-06-30": 124529.65,
+            "2025-06-30": 146865.22,
+            "2024-06-30": 118675.0,
+            "2023-06-30": 108767.31,
+            "2022-06-30": 80150.35,
+            "2026-03-31": 43317.09,
+            "2025-03-31": 72949.03,
+            "2024-03-31": 51396.22,
+            "2023-03-31": 56107.37,
+            "2022-03-31": 42360.9
+          }
+        },
+        {
+          "name": "营业利润",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 262816.84,
+            "2024-12-31": 176796.19,
+            "2023-12-31": 153483.89,
+            "2022-12-31": 138024.2,
+            "2021-12-31": 179438.32,
+            "2026-09-30": 671004.05,
+            "2025-09-30": 240913.13,
+            "2024-09-30": 126778.34,
+            "2023-09-30": 114176.39,
+            "2022-09-30": 111770.89,
+            "2026-06-30": 276144.95,
+            "2025-06-30": 133902.85,
+            "2024-06-30": 77541.78,
+            "2023-06-30": 81823.06,
+            "2022-06-30": 84678.12,
+            "2026-03-31": 53903.8,
+            "2025-03-31": 70182.22,
+            "2024-03-31": 31808.16,
+            "2023-03-31": 47345.1,
+            "2022-03-31": 9959.86
+          }
+        },
+        {
+          "name": "利润总额",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 264965.01,
+            "2024-12-31": 175480.76,
+            "2023-12-31": 152121.77,
+            "2022-12-31": 136870.92,
+            "2021-12-31": 178694.67,
+            "2026-09-30": 670895.39,
+            "2025-09-30": 240796.3,
+            "2024-09-30": 126691.4,
+            "2023-09-30": 114178.15,
+            "2022-09-30": 111731.7,
+            "2026-06-30": 276055.79,
+            "2025-06-30": 133820.7,
+            "2024-06-30": 77521.48,
+            "2023-06-30": 81796.12,
+            "2022-06-30": 84654.86,
+            "2026-03-31": 53883.82,
+            "2025-03-31": 70108.04,
+            "2024-03-31": 31794.34,
+            "2023-03-31": 47300.94,
+            "2022-03-31": 9962.45
+          }
+        },
+        {
+          "name": "所得税",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 53856.71,
+            "2024-12-31": 26611.37,
+            "2023-12-31": 22937.97,
+            "2022-12-31": 21773.66,
+            "2021-12-31": 39916.07,
+            "2026-09-30": 163297.47,
+            "2025-09-30": 51834.95,
+            "2024-09-30": 12752.4,
+            "2023-09-30": 16719.23,
+            "2022-09-30": 19235.61,
+            "2026-06-30": 66423.66,
+            "2025-06-30": 30288.53,
+            "2024-06-30": 7077.21,
+            "2023-06-30": 14150.04,
+            "2022-06-30": 14368.06,
+            "2026-03-31": 9670.83,
+            "2025-03-31": 17669.21,
+            "2024-03-31": 4041.95,
+            "2023-03-31": 7557.89,
+            "2022-03-31": 1050.81
+          }
+        },
+        {
+          "name": "归属母公司净利润",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 210833.35,
+            "2024-12-31": 148553.29,
+            "2023-12-31": 127443.49,
+            "2022-12-31": 118133.92,
+            "2021-12-31": 142406.7,
+            "2026-09-30": 507658.07,
+            "2025-09-30": 188327.85,
+            "2024-09-30": 114338.72,
+            "2023-09-30": 95938.47,
+            "2022-09-30": 95713.69,
+            "2026-06-30": 209665.25,
+            "2025-06-30": 103513.55,
+            "2024-06-30": 71419.33,
+            "2023-06-30": 65734.8,
+            "2022-06-30": 72360.45,
+            "2026-03-31": 43334.8,
+            "2025-03-31": 52464.07,
+            "2024-03-31": 27938.14,
+            "2023-03-31": 36422.1,
+            "2022-03-31": 10637.83
+          }
+        }
+      ],
+      "raw": {
+        "year": [
+          {
+            "2025": 506842.36,
+            "2024": 454323.9,
+            "2023": 365203.54,
+            "2022": 315905.11,
+            "index": "营业收入",
+            "2021": 348342.04
+          },
+          {
+            "2025": 238636.89,
+            "2024": 182876.92,
+            "2023": 166398.27,
+            "2022": 174636.3,
+            "index": "手续费及佣金净收入",
+            "2021": 191832.0
+          },
+          {
+            "2025": 238346.27,
+            "2024": 144657.21,
+            "2023": 82732.61,
+            "2022": 105213.62,
+            "index": "投资收益",
+            "2021": 90541.51
+          },
+          {
+            "2025": 244025.52,
+            "2024": 277527.71,
+            "2023": 211719.65,
+            "2022": 177880.91,
+            "index": "营业支出",
+            "2021": 168903.72
+          },
+          {
+            "2025": 262816.84,
+            "2024": 176796.19,
+            "2023": 153483.89,
+            "2022": 138024.2,
+            "index": "营业利润",
+            "2021": 179438.32
+          },
+          {
+            "2025": 264965.01,
+            "2024": 175480.76,
+            "2023": 152121.77,
+            "2022": 136870.92,
+            "index": "利润总额",
+            "2021": 178694.67
+          },
+          {
+            "2025": 53856.71,
+            "2024": 26611.37,
+            "2023": 22937.97,
+            "2022": 21773.66,
+            "index": "所得税",
+            "2021": 39916.07
+          },
+          {
+            "2025": 210833.35,
+            "2024": 148553.29,
+            "2023": 127443.49,
+            "2022": 118133.92,
+            "index": "归属母公司净利润",
+            "2021": 142406.7
+          }
+        ],
+        "middle": [
+          {
+            "2026": 400674.59,
+            "2025": 280768.08,
+            "2024": 196216.78,
+            "2023": 190590.37,
+            "2022": 164828.47,
+            "index": "营业收入"
+          },
+          {
+            "2026": 127048.17,
+            "2025": 110293.46,
+            "2024": 79992.45,
+            "2023": 82053.46,
+            "2022": 88427.72,
+            "index": "手续费及佣金净收入"
+          },
+          {
+            "2026": 115447.38,
+            "2025": 115763.1,
+            "2024": 49540.76,
+            "2023": 38415.12,
+            "2022": 57658.55,
+            "index": "投资收益"
+          },
+          {
+            "2026": 124529.65,
+            "2025": 146865.22,
+            "2024": 118675.0,
+            "2023": 108767.31,
+            "2022": 80150.35,
+            "index": "营业支出"
+          },
+          {
+            "2026": 276144.95,
+            "2025": 133902.85,
+            "2024": 77541.78,
+            "2023": 81823.06,
+            "2022": 84678.12,
+            "index": "营业利润"
+          },
+          {
+            "2026": 276055.79,
+            "2025": 133820.7,
+            "2024": 77521.48,
+            "2023": 81796.12,
+            "2022": 84654.86,
+            "index": "利润总额"
+          },
+          {
+            "2026": 66423.66,
+            "2025": 30288.53,
+            "2024": 7077.21,
+            "2023": 14150.04,
+            "2022": 14368.06,
+            "index": "所得税"
+          },
+          {
+            "2026": 209665.25,
+            "2025": 103513.55,
+            "2024": 71419.33,
+            "2023": 65734.8,
+            "2022": 72360.45,
+            "index": "归属母公司净利润"
+          }
+        ],
+        "one": [
+          {
+            "2026": 97220.89,
+            "2025": 143131.24,
+            "2024": 83204.38,
+            "2023": 103452.47,
+            "2022": 52320.76,
+            "index": "营业收入"
+          },
+          {
+            "2026": 68635.31,
+            "2025": 61094.9,
+            "2024": 37233.47,
+            "2023": 34737.69,
+            "2022": 38212.27,
+            "index": "手续费及佣金净收入"
+          },
+          {
+            "2026": 47776.96,
+            "2025": 75517.45,
+            "2024": 19137.8,
+            "2023": 36251.02,
+            "2022": 24988.04,
+            "index": "投资收益"
+          },
+          {
+            "2026": 43317.09,
+            "2025": 72949.03,
+            "2024": 51396.22,
+            "2023": 56107.37,
+            "2022": 42360.9,
+            "index": "营业支出"
+          },
+          {
+            "2026": 53903.8,
+            "2025": 70182.22,
+            "2024": 31808.16,
+            "2023": 47345.1,
+            "2022": 9959.86,
+            "index": "营业利润"
+          },
+          {
+            "2026": 53883.82,
+            "2025": 70108.04,
+            "2024": 31794.34,
+            "2023": 47300.94,
+            "2022": 9962.45,
+            "index": "利润总额"
+          },
+          {
+            "2026": 9670.83,
+            "2025": 17669.21,
+            "2024": 4041.95,
+            "2023": 7557.89,
+            "2022": 1050.81,
+            "index": "所得税"
+          },
+          {
+            "2026": 43334.8,
+            "2025": 52464.07,
+            "2024": 27938.14,
+            "2023": 36422.1,
+            "2022": 10637.83,
+            "index": "归属母公司净利润"
+          }
+        ],
+        "three": [
+          {
+            "2026": 876332.35,
+            "2025": 442336.54,
+            "2024": 317721.71,
+            "2023": 272043.71,
+            "2022": 240063.36,
+            "index": "营业收入"
+          },
+          {
+            "2026": 193634.61,
+            "2025": 171913.64,
+            "2024": 116688.93,
+            "2023": 119412.18,
+            "2022": 129893.52,
+            "index": "手续费及佣金净收入"
+          },
+          {
+            "2026": 126583.16,
+            "2025": 183003.89,
+            "2024": 77271.49,
+            "2023": 57940.63,
+            "2022": 85240.61,
+            "index": "投资收益"
+          },
+          {
+            "2026": 205328.3,
+            "2025": 201423.41,
+            "2024": 190943.38,
+            "2023": 157867.33,
+            "2022": 128292.47,
+            "index": "营业支出"
+          },
+          {
+            "2026": 671004.05,
+            "2025": 240913.13,
+            "2024": 126778.34,
+            "2023": 114176.39,
+            "2022": 111770.89,
+            "index": "营业利润"
+          },
+          {
+            "2026": 670895.39,
+            "2025": 240796.3,
+            "2024": 126691.4,
+            "2023": 114178.15,
+            "2022": 111731.7,
+            "index": "利润总额"
+          },
+          {
+            "2026": 163297.47,
+            "2025": 51834.95,
+            "2024": 12752.4,
+            "2023": 16719.23,
+            "2022": 19235.61,
+            "index": "所得税"
+          },
+          {
+            "2026": 507658.07,
+            "2025": 188327.85,
+            "2024": 114338.72,
+            "2023": 95938.47,
+            "2022": 95713.69,
+            "index": "归属母公司净利润"
+          }
+        ]
+      }
+    },
+    "balance_sheet": {
+      "label": "资产负债表",
+      "unit": "万元",
+      "cumulative": false,
+      "periods": [
+        "2026-09-30",
+        "2026-06-30",
+        "2026-03-31",
+        "2025-12-31",
+        "2025-09-30",
+        "2025-06-30",
+        "2025-03-31",
+        "2024-12-31",
+        "2024-09-30",
+        "2024-06-30",
+        "2024-03-31",
+        "2023-12-31",
+        "2023-09-30",
+        "2023-06-30",
+        "2023-03-31",
+        "2022-12-31",
+        "2022-09-30",
+        "2022-06-30",
+        "2022-03-31",
+        "2021-12-31"
+      ],
+      "rows": [
+        {
+          "name": "资产类科目",
+          "is_section": true,
+          "values": {
+            "2025-12-31": null,
+            "2024-12-31": null,
+            "2023-12-31": null,
+            "2022-12-31": null,
+            "2021-12-31": null,
+            "2026-09-30": null,
+            "2025-09-30": null,
+            "2024-09-30": null,
+            "2023-09-30": null,
+            "2022-09-30": null,
+            "2026-06-30": null,
+            "2025-06-30": null,
+            "2024-06-30": null,
+            "2023-06-30": null,
+            "2022-06-30": null,
+            "2026-03-31": null,
+            "2025-03-31": null,
+            "2024-03-31": null,
+            "2023-03-31": null,
+            "2022-03-31": null
+          }
+        },
+        {
+          "name": "货币资金",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 2750859.0,
+            "2024-12-31": 2088471.8,
+            "2023-12-31": 1310697.08,
+            "2022-12-31": 1502475.83,
+            "2021-12-31": 1613863.64,
+            "2026-09-30": 3127471.98,
+            "2025-09-30": 2508597.0,
+            "2024-09-30": 1967219.42,
+            "2023-09-30": 1283796.37,
+            "2022-09-30": 1479695.29,
+            "2026-06-30": 3308898.54,
+            "2025-06-30": 2226165.03,
+            "2024-06-30": 1524079.08,
+            "2023-06-30": 1540817.03,
+            "2022-06-30": 1774008.61,
+            "2026-03-31": 3074395.35,
+            "2025-03-31": 2132211.39,
+            "2024-03-31": 1596337.02,
+            "2023-03-31": 1550634.55,
+            "2022-03-31": 1548132.69
+          }
+        },
+        {
+          "name": "结算备付金",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 923496.18,
+            "2024-12-31": 814733.96,
+            "2023-12-31": 598319.93,
+            "2022-12-31": 603586.61,
+            "2021-12-31": 567692.76,
+            "2026-09-30": 883812.64,
+            "2025-09-30": 870887.55,
+            "2024-09-30": 613108.83,
+            "2023-09-30": 613904.98,
+            "2022-09-30": 576366.3,
+            "2026-06-30": 1046839.96,
+            "2025-06-30": 759775.99,
+            "2024-06-30": 635939.51,
+            "2023-06-30": 688956.84,
+            "2022-06-30": 642101.89,
+            "2026-03-31": 989715.2,
+            "2025-03-31": 838630.47,
+            "2024-03-31": 631738.37,
+            "2023-03-31": 694460.1,
+            "2022-03-31": 609788.9
+          }
+        },
+        {
+          "name": "以公允价值计量且其变动计入当期损益的金融资产",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 2665320.5,
+            "2024-12-31": 3672039.85,
+            "2023-12-31": 2759138.35,
+            "2022-12-31": 2566764.18,
+            "2021-12-31": 2337685.55,
+            "2026-09-30": 4533381.86,
+            "2025-09-30": 2657669.46,
+            "2024-09-30": 3793207.44,
+            "2023-09-30": 2700069.77,
+            "2022-09-30": 2917325.47,
+            "2026-06-30": 3558711.64,
+            "2025-06-30": 2864180.23,
+            "2024-06-30": 3193945.53,
+            "2023-06-30": 2701019.23,
+            "2022-06-30": 2813816.32,
+            "2026-03-31": 2886877.29,
+            "2025-03-31": 3536546.4,
+            "2024-03-31": 3386967.92,
+            "2023-03-31": 2732048.94,
+            "2022-03-31": 3090466.21
+          }
+        },
+        {
+          "name": "买入返售金融资产",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 130773.64,
+            "2024-12-31": 155861.16,
+            "2023-12-31": 127397.31,
+            "2022-12-31": 164083.63,
+            "2021-12-31": 239947.63,
+            "2026-09-30": 139622.31,
+            "2025-09-30": 135392.98,
+            "2024-09-30": 97126.58,
+            "2023-09-30": 181545.25,
+            "2022-09-30": 137177.31,
+            "2026-06-30": 123806.33,
+            "2025-06-30": 133405.22,
+            "2024-06-30": 103707.66,
+            "2023-06-30": 172409.47,
+            "2022-06-30": 175808.01,
+            "2026-03-31": 127123.53,
+            "2025-03-31": 153495.79,
+            "2024-03-31": 120914.12,
+            "2023-03-31": 187898.54,
+            "2022-03-31": 247691.29
+          }
+        },
+        {
+          "name": "可供出售金融资产",
+          "is_section": true,
+          "values": {
+            "2025-12-31": null,
+            "2024-12-31": null,
+            "2023-12-31": null,
+            "2022-12-31": null,
+            "2021-12-31": null,
+            "2026-09-30": null,
+            "2025-09-30": null,
+            "2024-09-30": null,
+            "2023-09-30": null,
+            "2022-09-30": null,
+            "2026-06-30": null,
+            "2025-06-30": null,
+            "2024-06-30": null,
+            "2023-06-30": null,
+            "2022-06-30": null,
+            "2026-03-31": null,
+            "2025-03-31": null,
+            "2024-03-31": null,
+            "2023-03-31": null,
+            "2022-03-31": null
+          }
+        },
+        {
+          "name": "总资产",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 10628132.89,
+            "2024-12-31": 10301409.43,
+            "2023-12-31": 7955763.54,
+            "2022-12-31": 7388890.37,
+            "2021-12-31": 7364058.62,
+            "2026-09-30": 12277029.65,
+            "2025-09-30": 10665475.64,
+            "2024-09-30": 9160515.04,
+            "2023-09-30": 7810310.43,
+            "2022-09-30": 7164023.14,
+            "2026-06-30": 11878019.71,
+            "2025-06-30": 10211772.79,
+            "2024-06-30": 8440288.13,
+            "2023-06-30": 8092145.73,
+            "2022-06-30": 7424611.61,
+            "2026-03-31": 11152696.56,
+            "2025-03-31": 10194432.83,
+            "2024-03-31": 8371739.59,
+            "2023-03-31": 8131833.84,
+            "2022-03-31": 7558836.79
+          }
+        },
+        {
+          "name": "负债类科目",
+          "is_section": true,
+          "values": {
+            "2025-12-31": null,
+            "2024-12-31": null,
+            "2023-12-31": null,
+            "2022-12-31": null,
+            "2021-12-31": null,
+            "2026-09-30": null,
+            "2025-09-30": null,
+            "2024-09-30": null,
+            "2023-09-30": null,
+            "2022-09-30": null,
+            "2026-06-30": null,
+            "2025-06-30": null,
+            "2024-06-30": null,
+            "2023-06-30": null,
+            "2022-06-30": null,
+            "2026-03-31": null,
+            "2025-03-31": null,
+            "2024-03-31": null,
+            "2023-03-31": null,
+            "2022-03-31": null
+          }
+        },
+        {
+          "name": "卖出回购金融资产款",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 1473407.58,
+            "2024-12-31": 2408353.06,
+            "2023-12-31": 1786644.94,
+            "2022-12-31": 1634536.85,
+            "2021-12-31": 1560805.48,
+            "2026-09-30": 1385440.99,
+            "2025-09-30": 1892745.58,
+            "2024-09-30": 1999322.4,
+            "2023-09-30": 1670457.91,
+            "2022-09-30": 1402204.96,
+            "2026-06-30": 1395972.28,
+            "2025-06-30": 2316380.01,
+            "2024-06-30": 1741544.73,
+            "2023-06-30": 1654364.29,
+            "2022-06-30": 1434578.48,
+            "2026-03-31": 1315188.22,
+            "2025-03-31": 2216946.26,
+            "2024-03-31": 1926246.11,
+            "2023-03-31": 1743547.86,
+            "2022-03-31": 1648631.55
+          }
+        },
+        {
+          "name": "代理买卖证券款",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 3111410.49,
+            "2024-12-31": 2375662.65,
+            "2023-12-31": 1553192.63,
+            "2022-12-31": 1700097.69,
+            "2021-12-31": 1721037.68,
+            "2026-09-30": 3381565.82,
+            "2025-09-30": 2905949.5,
+            "2024-09-30": 2132844.11,
+            "2023-09-30": 1531405.95,
+            "2022-09-30": 1678715.93,
+            "2026-06-30": 3721907.24,
+            "2025-06-30": 2549311.69,
+            "2024-06-30": 1706796.63,
+            "2023-06-30": 1822369.77,
+            "2022-06-30": 2053512.14,
+            "2026-03-31": 3500511.23,
+            "2025-03-31": 2466209.8,
+            "2024-03-31": 1729066.53,
+            "2023-03-31": 1841593.59,
+            "2022-03-31": 1751748.68
+          }
+        },
+        {
+          "name": "总负债",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 8239247.39,
+            "2024-12-31": 8049238.01,
+            "2023-12-31": 5840890.73,
+            "2022-12-31": 5367739.31,
+            "2021-12-31": 5399624.88,
+            "2026-09-30": 9242482.83,
+            "2025-09-30": 8290121.11,
+            "2024-09-30": 6953248.78,
+            "2023-09-30": 5729776.18,
+            "2022-09-30": 5162426.88,
+            "2026-06-30": 9140120.27,
+            "2025-06-30": 7894062.08,
+            "2024-06-30": 6282448.42,
+            "2023-06-30": 6034701.55,
+            "2022-06-30": 5440483.19,
+            "2026-03-31": 8507482.24,
+            "2025-03-31": 7903399.62,
+            "2024-03-31": 6221871.13,
+            "2023-03-31": 6067036.92,
+            "2022-03-31": 5587805.85
+          }
+        },
+        {
+          "name": "股东权益类科目",
+          "is_section": true,
+          "values": {
+            "2025-12-31": null,
+            "2024-12-31": null,
+            "2023-12-31": null,
+            "2022-12-31": null,
+            "2021-12-31": null,
+            "2026-09-30": null,
+            "2025-09-30": null,
+            "2024-09-30": null,
+            "2023-09-30": null,
+            "2022-09-30": null,
+            "2026-06-30": null,
+            "2025-06-30": null,
+            "2024-06-30": null,
+            "2023-06-30": null,
+            "2022-06-30": null,
+            "2026-03-31": null,
+            "2025-03-31": null,
+            "2024-03-31": null,
+            "2023-03-31": null,
+            "2022-03-31": null
+          }
+        },
+        {
+          "name": "实收资本（或股本）",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 467841.7,
+            "2024-12-31": 469771.53,
+            "2023-12-31": 469766.36,
+            "2022-12-31": 469766.26,
+            "2021-12-31": 469765.89,
+            "2026-09-30": 502420.93,
+            "2025-09-30": 467840.02,
+            "2024-09-30": 469766.63,
+            "2023-09-30": 469766.31,
+            "2022-09-30": 469766.25,
+            "2026-06-30": 502420.93,
+            "2025-06-30": 467839.85,
+            "2024-06-30": 469766.63,
+            "2023-06-30": 469766.3,
+            "2022-06-30": 469766.12,
+            "2026-03-31": 502420.93,
+            "2025-03-31": 467839.82,
+            "2024-03-31": 469766.6,
+            "2023-03-31": 469766.28,
+            "2022-03-31": 469766.07
+          }
+        },
+        {
+          "name": "一般风险准备",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 170785.16,
+            "2024-12-31": 147323.84,
+            "2023-12-31": 128075.61,
+            "2022-12-31": 212291.16,
+            "2021-12-31": 188745.01,
+            "2026-09-30": 166236.66,
+            "2025-09-30": 147687.83,
+            "2024-09-30": 128496.12,
+            "2023-09-30": 212684.69,
+            "2022-09-30": 189234.95,
+            "2026-06-30": 170785.28,
+            "2025-06-30": 147584.05,
+            "2024-06-30": 128355.79,
+            "2023-06-30": 113329.26,
+            "2022-06-30": 189084.36,
+            "2026-03-31": 170785.22,
+            "2025-03-31": 147455.46,
+            "2024-03-31": 128206.52,
+            "2023-03-31": 212403.85,
+            "2022-03-31": 188908.49
+          }
+        },
+        {
+          "name": "未分配利润",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 603884.48,
+            "2024-12-31": 495827.4,
+            "2023-12-31": 447328.33,
+            "2022-12-31": 408257.23,
+            "2021-12-31": 372896.12,
+            "2026-09-30": 1055800.65,
+            "2025-09-30": 663323.12,
+            "2024-09-30": 514053.36,
+            "2023-09-30": 456080.39,
+            "2022-09-30": 420605.58,
+            "2026-06-30": 753259.21,
+            "2025-06-30": 578381.25,
+            "2024-06-30": 471274.3,
+            "2023-06-30": 426267.05,
+            "2022-06-30": 397470.16,
+            "2026-03-31": 647219.33,
+            "2025-03-31": 564883.26,
+            "2024-03-31": 474913.25,
+            "2023-03-31": 444158.29,
+            "2022-03-31": 383094.49
+          }
+        },
+        {
+          "name": "所有者权益",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 2388885.5,
+            "2024-12-31": 2252171.41,
+            "2023-12-31": 2114872.82,
+            "2022-12-31": 2021151.06,
+            "2021-12-31": 1964433.74,
+            "2026-09-30": 3034546.82,
+            "2025-09-30": 2375354.54,
+            "2024-09-30": 2207266.26,
+            "2023-09-30": 2080534.25,
+            "2022-09-30": 2001596.27,
+            "2026-06-30": 2737899.44,
+            "2025-06-30": 2317710.7,
+            "2024-06-30": 2157839.7,
+            "2023-06-30": 2057444.18,
+            "2022-06-30": 1984128.42,
+            "2026-03-31": 2645214.32,
+            "2025-03-31": 2291033.21,
+            "2024-03-31": 2149868.45,
+            "2023-03-31": 2064796.92,
+            "2022-03-31": 1971030.94
+          }
+        }
+      ],
+      "raw": {
+        "year": [
+          {
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "资产类科目",
+            "2021": null
+          },
+          {
+            "2025": 2750859.0,
+            "2024": 2088471.8,
+            "2023": 1310697.08,
+            "2022": 1502475.83,
+            "index": "货币资金",
+            "2021": 1613863.64
+          },
+          {
+            "2025": 923496.18,
+            "2024": 814733.96,
+            "2023": 598319.93,
+            "2022": 603586.61,
+            "index": "结算备付金",
+            "2021": 567692.76
+          },
+          {
+            "2025": 2665320.5,
+            "2024": 3672039.85,
+            "2023": 2759138.35,
+            "2022": 2566764.18,
+            "index": "以公允价值计量且其变动计入当期损益的金融资产",
+            "2021": 2337685.55
+          },
+          {
+            "2025": 130773.64,
+            "2024": 155861.16,
+            "2023": 127397.31,
+            "2022": 164083.63,
+            "index": "买入返售金融资产",
+            "2021": 239947.63
+          },
+          {
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "可供出售金融资产",
+            "2021": null
+          },
+          {
+            "2025": 10628132.89,
+            "2024": 10301409.43,
+            "2023": 7955763.54,
+            "2022": 7388890.37,
+            "index": "总资产",
+            "2021": 7364058.62
+          },
+          {
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "负债类科目",
+            "2021": null
+          },
+          {
+            "2025": 1473407.58,
+            "2024": 2408353.06,
+            "2023": 1786644.94,
+            "2022": 1634536.85,
+            "index": "卖出回购金融资产款",
+            "2021": 1560805.48
+          },
+          {
+            "2025": 3111410.49,
+            "2024": 2375662.65,
+            "2023": 1553192.63,
+            "2022": 1700097.69,
+            "index": "代理买卖证券款",
+            "2021": 1721037.68
+          },
+          {
+            "2025": 8239247.39,
+            "2024": 8049238.01,
+            "2023": 5840890.73,
+            "2022": 5367739.31,
+            "index": "总负债",
+            "2021": 5399624.88
+          },
+          {
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "股东权益类科目",
+            "2021": null
+          },
+          {
+            "2025": 467841.7,
+            "2024": 469771.53,
+            "2023": 469766.36,
+            "2022": 469766.26,
+            "index": "实收资本（或股本）",
+            "2021": 469765.89
+          },
+          {
+            "2025": 170785.16,
+            "2024": 147323.84,
+            "2023": 128075.61,
+            "2022": 212291.16,
+            "index": "一般风险准备",
+            "2021": 188745.01
+          },
+          {
+            "2025": 603884.48,
+            "2024": 495827.4,
+            "2023": 447328.33,
+            "2022": 408257.23,
+            "index": "未分配利润",
+            "2021": 372896.12
+          },
+          {
+            "2025": 2388885.5,
+            "2024": 2252171.41,
+            "2023": 2114872.82,
+            "2022": 2021151.06,
+            "index": "所有者权益",
+            "2021": 1964433.74
+          }
+        ],
+        "middle": [
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "资产类科目"
+          },
+          {
+            "2026": 3308898.54,
+            "2025": 2226165.03,
+            "2024": 1524079.08,
+            "2023": 1540817.03,
+            "2022": 1774008.61,
+            "index": "货币资金"
+          },
+          {
+            "2026": 1046839.96,
+            "2025": 759775.99,
+            "2024": 635939.51,
+            "2023": 688956.84,
+            "2022": 642101.89,
+            "index": "结算备付金"
+          },
+          {
+            "2026": 3558711.64,
+            "2025": 2864180.23,
+            "2024": 3193945.53,
+            "2023": 2701019.23,
+            "2022": 2813816.32,
+            "index": "以公允价值计量且其变动计入当期损益的金融资产"
+          },
+          {
+            "2026": 123806.33,
+            "2025": 133405.22,
+            "2024": 103707.66,
+            "2023": 172409.47,
+            "2022": 175808.01,
+            "index": "买入返售金融资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "可供出售金融资产"
+          },
+          {
+            "2026": 11878019.71,
+            "2025": 10211772.79,
+            "2024": 8440288.13,
+            "2023": 8092145.73,
+            "2022": 7424611.61,
+            "index": "总资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "负债类科目"
+          },
+          {
+            "2026": 1395972.28,
+            "2025": 2316380.01,
+            "2024": 1741544.73,
+            "2023": 1654364.29,
+            "2022": 1434578.48,
+            "index": "卖出回购金融资产款"
+          },
+          {
+            "2026": 3721907.24,
+            "2025": 2549311.69,
+            "2024": 1706796.63,
+            "2023": 1822369.77,
+            "2022": 2053512.14,
+            "index": "代理买卖证券款"
+          },
+          {
+            "2026": 9140120.27,
+            "2025": 7894062.08,
+            "2024": 6282448.42,
+            "2023": 6034701.55,
+            "2022": 5440483.19,
+            "index": "总负债"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "股东权益类科目"
+          },
+          {
+            "2026": 502420.93,
+            "2025": 467839.85,
+            "2024": 469766.63,
+            "2023": 469766.3,
+            "2022": 469766.12,
+            "index": "实收资本（或股本）"
+          },
+          {
+            "2026": 170785.28,
+            "2025": 147584.05,
+            "2024": 128355.79,
+            "2023": 113329.26,
+            "2022": 189084.36,
+            "index": "一般风险准备"
+          },
+          {
+            "2026": 753259.21,
+            "2025": 578381.25,
+            "2024": 471274.3,
+            "2023": 426267.05,
+            "2022": 397470.16,
+            "index": "未分配利润"
+          },
+          {
+            "2026": 2737899.44,
+            "2025": 2317710.7,
+            "2024": 2157839.7,
+            "2023": 2057444.18,
+            "2022": 1984128.42,
+            "index": "所有者权益"
+          }
+        ],
+        "one": [
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "资产类科目"
+          },
+          {
+            "2026": 3074395.35,
+            "2025": 2132211.39,
+            "2024": 1596337.02,
+            "2023": 1550634.55,
+            "2022": 1548132.69,
+            "index": "货币资金"
+          },
+          {
+            "2026": 989715.2,
+            "2025": 838630.47,
+            "2024": 631738.37,
+            "2023": 694460.1,
+            "2022": 609788.9,
+            "index": "结算备付金"
+          },
+          {
+            "2026": 2886877.29,
+            "2025": 3536546.4,
+            "2024": 3386967.92,
+            "2023": 2732048.94,
+            "2022": 3090466.21,
+            "index": "以公允价值计量且其变动计入当期损益的金融资产"
+          },
+          {
+            "2026": 127123.53,
+            "2025": 153495.79,
+            "2024": 120914.12,
+            "2023": 187898.54,
+            "2022": 247691.29,
+            "index": "买入返售金融资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "可供出售金融资产"
+          },
+          {
+            "2026": 11152696.56,
+            "2025": 10194432.83,
+            "2024": 8371739.59,
+            "2023": 8131833.84,
+            "2022": 7558836.79,
+            "index": "总资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "负债类科目"
+          },
+          {
+            "2026": 1315188.22,
+            "2025": 2216946.26,
+            "2024": 1926246.11,
+            "2023": 1743547.86,
+            "2022": 1648631.55,
+            "index": "卖出回购金融资产款"
+          },
+          {
+            "2026": 3500511.23,
+            "2025": 2466209.8,
+            "2024": 1729066.53,
+            "2023": 1841593.59,
+            "2022": 1751748.68,
+            "index": "代理买卖证券款"
+          },
+          {
+            "2026": 8507482.24,
+            "2025": 7903399.62,
+            "2024": 6221871.13,
+            "2023": 6067036.92,
+            "2022": 5587805.85,
+            "index": "总负债"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "股东权益类科目"
+          },
+          {
+            "2026": 502420.93,
+            "2025": 467839.82,
+            "2024": 469766.6,
+            "2023": 469766.28,
+            "2022": 469766.07,
+            "index": "实收资本（或股本）"
+          },
+          {
+            "2026": 170785.22,
+            "2025": 147455.46,
+            "2024": 128206.52,
+            "2023": 212403.85,
+            "2022": 188908.49,
+            "index": "一般风险准备"
+          },
+          {
+            "2026": 647219.33,
+            "2025": 564883.26,
+            "2024": 474913.25,
+            "2023": 444158.29,
+            "2022": 383094.49,
+            "index": "未分配利润"
+          },
+          {
+            "2026": 2645214.32,
+            "2025": 2291033.21,
+            "2024": 2149868.45,
+            "2023": 2064796.92,
+            "2022": 1971030.94,
+            "index": "所有者权益"
+          }
+        ],
+        "three": [
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "资产类科目"
+          },
+          {
+            "2026": 3127471.98,
+            "2025": 2508597.0,
+            "2024": 1967219.42,
+            "2023": 1283796.37,
+            "2022": 1479695.29,
+            "index": "货币资金"
+          },
+          {
+            "2026": 883812.64,
+            "2025": 870887.55,
+            "2024": 613108.83,
+            "2023": 613904.98,
+            "2022": 576366.3,
+            "index": "结算备付金"
+          },
+          {
+            "2026": 4533381.86,
+            "2025": 2657669.46,
+            "2024": 3793207.44,
+            "2023": 2700069.77,
+            "2022": 2917325.47,
+            "index": "以公允价值计量且其变动计入当期损益的金融资产"
+          },
+          {
+            "2026": 139622.31,
+            "2025": 135392.98,
+            "2024": 97126.58,
+            "2023": 181545.25,
+            "2022": 137177.31,
+            "index": "买入返售金融资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "可供出售金融资产"
+          },
+          {
+            "2026": 12277029.65,
+            "2025": 10665475.64,
+            "2024": 9160515.04,
+            "2023": 7810310.43,
+            "2022": 7164023.14,
+            "index": "总资产"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "负债类科目"
+          },
+          {
+            "2026": 1385440.99,
+            "2025": 1892745.58,
+            "2024": 1999322.4,
+            "2023": 1670457.91,
+            "2022": 1402204.96,
+            "index": "卖出回购金融资产款"
+          },
+          {
+            "2026": 3381565.82,
+            "2025": 2905949.5,
+            "2024": 2132844.11,
+            "2023": 1531405.95,
+            "2022": 1678715.93,
+            "index": "代理买卖证券款"
+          },
+          {
+            "2026": 9242482.83,
+            "2025": 8290121.11,
+            "2024": 6953248.78,
+            "2023": 5729776.18,
+            "2022": 5162426.88,
+            "index": "总负债"
+          },
+          {
+            "2026": null,
+            "2025": null,
+            "2024": null,
+            "2023": null,
+            "2022": null,
+            "index": "股东权益类科目"
+          },
+          {
+            "2026": 502420.93,
+            "2025": 467840.02,
+            "2024": 469766.63,
+            "2023": 469766.31,
+            "2022": 469766.25,
+            "index": "实收资本（或股本）"
+          },
+          {
+            "2026": 166236.66,
+            "2025": 147687.83,
+            "2024": 128496.12,
+            "2023": 212684.69,
+            "2022": 189234.95,
+            "index": "一般风险准备"
+          },
+          {
+            "2026": 1055800.65,
+            "2025": 663323.12,
+            "2024": 514053.36,
+            "2023": 456080.39,
+            "2022": 420605.58,
+            "index": "未分配利润"
+          },
+          {
+            "2026": 3034546.82,
+            "2025": 2375354.54,
+            "2024": 2207266.26,
+            "2023": 2080534.25,
+            "2022": 2001596.27,
+            "index": "所有者权益"
+          }
+        ]
+      }
+    },
+    "cash_flow_statement": {
+      "label": "现金流量表",
+      "unit": "万元",
+      "cumulative": true,
+      "periods": [
+        "2026-09-30",
+        "2026-06-30",
+        "2026-03-31",
+        "2025-12-31",
+        "2025-09-30",
+        "2025-06-30",
+        "2025-03-31",
+        "2024-12-31",
+        "2024-09-30",
+        "2024-06-30",
+        "2024-03-31",
+        "2023-12-31",
+        "2023-09-30",
+        "2023-06-30",
+        "2023-03-31",
+        "2022-12-31",
+        "2022-09-30",
+        "2022-06-30",
+        "2022-03-31",
+        "2021-12-31"
+      ],
+      "rows": [
+        {
+          "name": "经营活动产生的现金流量净额",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 653904.76,
+            "2024-12-31": 464091.94,
+            "2023-12-31": -497231.61,
+            "2022-12-31": -21533.46,
+            "2021-12-31": 126.84,
+            "2026-09-30": 274551.01,
+            "2025-09-30": 509252.23,
+            "2024-09-30": 535918.39,
+            "2023-09-30": -497271.68,
+            "2022-09-30": -148798.34,
+            "2026-06-30": 522288.71,
+            "2025-06-30": 406796.26,
+            "2024-06-30": 118107.86,
+            "2023-06-30": -217977.39,
+            "2022-06-30": 264920.12,
+            "2026-03-31": 323379.14,
+            "2025-03-31": 217570.46,
+            "2024-03-31": 217297.25,
+            "2023-03-31": -121888.58,
+            "2022-03-31": -75258.24
+          }
+        },
+        {
+          "name": "投资活动产生的现金流量净额",
+          "is_section": false,
+          "values": {
+            "2025-12-31": -39282.79,
+            "2024-12-31": -56087.24,
+            "2023-12-31": -45845.08,
+            "2022-12-31": -77010.85,
+            "2021-12-31": -61218.2,
+            "2026-09-30": -17685.16,
+            "2025-09-30": -28385.6,
+            "2024-09-30": -40126.67,
+            "2023-09-30": -4054.06,
+            "2022-09-30": -52774.01,
+            "2026-06-30": -7521.74,
+            "2025-06-30": -26982.28,
+            "2024-06-30": -24767.76,
+            "2023-06-30": -16336.72,
+            "2022-06-30": -25028.62,
+            "2026-03-31": -2016.05,
+            "2025-03-31": -4531.33,
+            "2024-03-31": -24048.45,
+            "2023-03-31": -11865.18,
+            "2022-03-31": -19113.0
+          }
+        },
+        {
+          "name": "筹资活动产生的现金流量净额",
+          "is_section": false,
+          "values": {
+            "2025-12-31": 157449.86,
+            "2024-12-31": 584533.95,
+            "2023-12-31": 346081.75,
+            "2022-12-31": 19225.99,
+            "2021-12-31": 420799.12,
+            "2026-09-30": 81522.35,
+            "2025-09-30": -3558.01,
+            "2024-09-30": 175834.06,
+            "2023-09-30": 291974.88,
+            "2022-09-30": 73723.0,
+            "2026-06-30": 166347.92,
+            "2025-06-30": -296271.01,
+            "2024-06-30": 156450.39,
+            "2023-06-30": 356777.85,
+            "2022-06-30": -5756.63,
+            "2026-03-31": 67533.33,
+            "2025-03-31": -146180.15,
+            "2024-03-31": 125072.69,
+            "2023-03-31": 273872.45,
+            "2022-03-31": 71375.25
+          }
+        }
+      ],
+      "raw": {
+        "year": [
+          {
+            "2025": 653904.76,
+            "2024": 464091.94,
+            "2023": -497231.61,
+            "2022": -21533.46,
+            "index": "经营活动产生的现金流量净额",
+            "2021": 126.84
+          },
+          {
+            "2025": -39282.79,
+            "2024": -56087.24,
+            "2023": -45845.08,
+            "2022": -77010.85,
+            "index": "投资活动产生的现金流量净额",
+            "2021": -61218.2
+          },
+          {
+            "2025": 157449.86,
+            "2024": 584533.95,
+            "2023": 346081.75,
+            "2022": 19225.99,
+            "index": "筹资活动产生的现金流量净额",
+            "2021": 420799.12
+          }
+        ],
+        "middle": [
+          {
+            "2026": 522288.71,
+            "2025": 406796.26,
+            "2024": 118107.86,
+            "2023": -217977.39,
+            "2022": 264920.12,
+            "index": "经营活动产生的现金流量净额"
+          },
+          {
+            "2026": -7521.74,
+            "2025": -26982.28,
+            "2024": -24767.76,
+            "2023": -16336.72,
+            "2022": -25028.62,
+            "index": "投资活动产生的现金流量净额"
+          },
+          {
+            "2026": 166347.92,
+            "2025": -296271.01,
+            "2024": 156450.39,
+            "2023": 356777.85,
+            "2022": -5756.63,
+            "index": "筹资活动产生的现金流量净额"
+          }
+        ],
+        "one": [
+          {
+            "2026": 323379.14,
+            "2025": 217570.46,
+            "2024": 217297.25,
+            "2023": -121888.58,
+            "2022": -75258.24,
+            "index": "经营活动产生的现金流量净额"
+          },
+          {
+            "2026": -2016.05,
+            "2025": -4531.33,
+            "2024": -24048.45,
+            "2023": -11865.18,
+            "2022": -19113.0,
+            "index": "投资活动产生的现金流量净额"
+          },
+          {
+            "2026": 67533.33,
+            "2025": -146180.15,
+            "2024": 125072.69,
+            "2023": 273872.45,
+            "2022": 71375.25,
+            "index": "筹资活动产生的现金流量净额"
+          }
+        ],
+        "three": [
+          {
+            "2026": 274551.01,
+            "2025": 509252.23,
+            "2024": 535918.39,
+            "2023": -497271.68,
+            "2022": -148798.34,
+            "index": "经营活动产生的现金流量净额"
+          },
+          {
+            "2026": -17685.16,
+            "2025": -28385.6,
+            "2024": -40126.67,
+            "2023": -4054.06,
+            "2022": -52774.01,
+            "index": "投资活动产生的现金流量净额"
+          },
+          {
+            "2026": 81522.35,
+            "2025": -3558.01,
+            "2024": 175834.06,
+            "2023": 291974.88,
+            "2022": 73723.0,
+            "index": "筹资活动产生的现金流量净额"
+          }
+        ]
+      }
+    }
+  },
+  "derived": {
+    "ttm_parent_net_profit_wan": 530163.57,
+    "ttm_parent_net_profit_yi": 53.02,
+    "ttm_parent_net_profit_latest_period": "2026-09-30",
+    "ttm_parent_net_profit_basis": "rolling",
+    "ttm_parent_net_profit_components": {
+      "annual_period": "2025-12-31",
+      "current_period": "2026-09-30",
+      "prior_same_period": "2025-09-30"
+    },
+    "latest_book_value_per_share": 6.0273,
+    "latest_main_indicators_report_date": "2026-09-30"
+  }
+}
