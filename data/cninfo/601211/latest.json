@@ -2,8 +2,8 @@
   "stock_code": "601211",
   "stock_name": "国泰海通",
   "report_date": "2026-12-19T00:00:00.000+00:00",
-  "fetched_at": "2026-12-22T07:30:48+08:00",
-  "content_hash": "sha256:4a0be16c807186efc4aa112da3d90be7ceb377390df33fa6d8978bde8be75616",
+  "fetched_at": "2026-12-25T21:26:03+08:00",
+  "content_hash": "sha256:22ec2885b6bdc184d6f15452241aa9f6b5c0976777d9da212ec4acd3bda49417",
   "bundle": {
     "company": {
       "stock_code": "601211",
@@ -26,13 +26,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 14075298100
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 13449124024
+          "value": null
         },
         {
           "field": "F041N",
@@ -94,13 +94,13 @@
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 14075298100
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 13449124024
+          "value": null
         },
         "负债率": {
           "field": "F041N",
@@ -159,8 +159,8 @@
         "F041N": 83.961,
         "F115N": 4052356186.0,
         "F111N": null,
-        "F020N": 14075298100,
-        "F021N": 13449124024,
+        "F020N": null,
+        "F021N": null,
         "F005N": 0.01,
         "ENDDATE": "2026-12-19T00:00:00.000+00:00"
       }
