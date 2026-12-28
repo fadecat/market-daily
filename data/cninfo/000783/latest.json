@@ -1,9 +1,9 @@
 {
   "stock_code": "000783",
   "stock_name": "长江证券",
-  "report_date": "2026-12-26T00:00:00.000+00:00",
-  "fetched_at": "2026-12-28T10:02:48+08:00",
-  "content_hash": "sha256:44e018b16b077a6e5fb0f0234395e9f3563631d67479f6331b5a1ecccab1d91a",
+  "report_date": null,
+  "fetched_at": "2026-12-29T00:00:33+08:00",
+  "content_hash": "sha256:83e395f9aa26ab1d884a766bde2495a28d99e8e72de6128edb24f7f7755767fe",
   "bundle": {
     "company": {
       "stock_code": "000783",
@@ -14,55 +14,55 @@
       "sign": 3
     },
     "head_strip": {
-      "report_date": "2026-12-26T00:00:00.000+00:00",
+      "report_date": null,
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 8.35
+          "value": null
         },
         {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5530072948
+          "value": null
         },
         {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5530072948
+          "value": null
         },
         {
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": 80.075
+          "value": null
         },
         {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": 8.482
+          "value": null
         },
         {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": 8874644121.68
+          "value": null
         },
         {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": 3655102399.16
+          "value": null
         },
         {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": 85974549517.49
+          "value": null
         },
         {
           "field": "F111N",
@@ -74,13 +74,13 @@
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": 21236736.23
+          "value": null
         },
         {
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-26T00:00:00.000+00:00"
+          "value": null
         }
       ],
       "by_label": {
@@ -88,49 +88,49 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 8.35
+          "value": null
         },
         "总股本": {
           "field": "F020N",
           "label": "总股本",
           "unit": "股",
-          "value": 5530072948
+          "value": null
         },
         "流通股本": {
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 5530072948
+          "value": null
         },
         "负债率": {
           "field": "F041N",
           "label": "负债率",
           "unit": "percent",
-          "value": 80.075
+          "value": null
         },
         "ROE": {
           "field": "F081N",
           "label": "ROE",
           "unit": "percent",
-          "value": 8.482
+          "value": null
         },
         "主营收入": {
           "field": "F089N",
           "label": "主营收入",
           "unit": "元",
-          "value": 8874644121.68
+          "value": null
         },
         "净利润": {
           "field": "F102N",
           "label": "净利润",
           "unit": "元",
-          "value": 3655102399.16
+          "value": null
         },
         "货币资金": {
           "field": "F109N",
           "label": "货币资金",
           "unit": "元",
-          "value": 85974549517.49
+          "value": null
         },
         "应收款": {
           "field": "F111N",
@@ -142,27 +142,27 @@
           "field": "F115N",
           "label": "商誉",
           "unit": "元",
-          "value": 21236736.23
+          "value": null
         },
         "报告期": {
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-26T00:00:00.000+00:00"
+          "value": null
         }
       },
       "raw": {
-        "F081N": 8.482,
-        "F089N": 8874644121.68,
-        "F102N": 3655102399.16,
-        "F109N": 85974549517.49,
-        "F041N": 80.075,
-        "F115N": 21236736.23,
+        "F081N": null,
+        "F089N": null,
+        "F102N": null,
+        "F109N": null,
+        "F041N": null,
+        "F115N": null,
         "F111N": null,
-        "F020N": 5530072948,
-        "F021N": 5530072948,
-        "F005N": 8.35,
-        "ENDDATE": "2026-12-26T00:00:00.000+00:00"
+        "F020N": null,
+        "F021N": null,
+        "F005N": null,
+        "ENDDATE": null
       }
     },
     "main_indicators": {
