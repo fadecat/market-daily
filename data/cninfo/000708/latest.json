@@ -1,9 +1,9 @@
 {
   "stock_code": "000708",
   "stock_name": "中信特钢",
-  "report_date": "2026-12-19T00:00:00.000+00:00",
-  "fetched_at": "2026-12-22T07:30:48+08:00",
-  "content_hash": "sha256:f09f28fdda9ad013bbca1e5e01700defe488ff2c005fececcbfcbc3346f23d78",
+  "report_date": "2026-12-26T00:00:00.000+00:00",
+  "fetched_at": "2026-12-28T10:02:48+08:00",
+  "content_hash": "sha256:be9d3767760bc35f660631157053f6d781ee679db515d269ce039b1f1c9a117f",
   "bundle": {
     "company": {
       "stock_code": "000708",
@@ -14,7 +14,7 @@
       "sign": 1
     },
     "head_strip": {
-      "report_date": "2026-12-19T00:00:00.000+00:00",
+      "report_date": "2026-12-26T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -162,7 +162,7 @@
         "F020N": 5047159063,
         "F021N": 5047159063,
         "F005N": 0.33,
-        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
+        "ENDDATE": "2026-12-26T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

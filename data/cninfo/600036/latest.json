@@ -1,9 +1,9 @@
 {
   "stock_code": "600036",
   "stock_name": "招商银行",
-  "report_date": "2026-12-19T00:00:00.000+00:00",
-  "fetched_at": "2026-12-25T10:26:53+08:00",
-  "content_hash": "sha256:af57c57e442976b190f7cb845075fed64314c9120f0005dfe356106259848617",
+  "report_date": "2026-12-26T00:00:00.000+00:00",
+  "fetched_at": "2026-12-28T10:02:48+08:00",
+  "content_hash": "sha256:844157e7eb7f16ae53200ddda30a5b55bbd302ba4de69f7b8cdd80d688ac5a4e",
   "bundle": {
     "company": {
       "stock_code": "600036",
@@ -14,13 +14,13 @@
       "sign": 2
     },
     "head_strip": {
-      "report_date": "2026-12-19T00:00:00.000+00:00",
+      "report_date": "2026-12-26T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.65
+          "value": 0.66
         },
         {
           "field": "F020N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -88,7 +88,7 @@
           "field": "F005N",
           "label": "质押率",
           "unit": "percent",
-          "value": 0.65
+          "value": 0.66
         },
         "总股本": {
           "field": "F020N",
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -161,8 +161,8 @@
         "F111N": null,
         "F020N": 20628944429,
         "F021N": 20628944429,
-        "F005N": 0.65,
-        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
+        "F005N": 0.66,
+        "ENDDATE": "2026-12-26T00:00:00.000+00:00"
       }
     },
     "main_indicators": {

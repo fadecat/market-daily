@@ -1,9 +1,9 @@
 {
   "stock_code": "000783",
   "stock_name": "长江证券",
-  "report_date": "2026-12-19T00:00:00.000+00:00",
-  "fetched_at": "2026-12-22T07:30:48+08:00",
-  "content_hash": "sha256:39b0ff8b330b75f57cbac8a4dbdb6aabd5c362c578cbee43c3c9983b2166e906",
+  "report_date": "2026-12-26T00:00:00.000+00:00",
+  "fetched_at": "2026-12-28T10:02:48+08:00",
+  "content_hash": "sha256:44e018b16b077a6e5fb0f0234395e9f3563631d67479f6331b5a1ecccab1d91a",
   "bundle": {
     "company": {
       "stock_code": "000783",
@@ -14,7 +14,7 @@
       "sign": 3
     },
     "head_strip": {
-      "report_date": "2026-12-19T00:00:00.000+00:00",
+      "report_date": "2026-12-26T00:00:00.000+00:00",
       "fields": [
         {
           "field": "F005N",
@@ -80,7 +80,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       ],
       "by_label": {
@@ -148,7 +148,7 @@
           "field": "ENDDATE",
           "label": "报告期",
           "unit": "date",
-          "value": "2026-12-19T00:00:00.000+00:00"
+          "value": "2026-12-26T00:00:00.000+00:00"
         }
       },
       "raw": {
@@ -162,7 +162,7 @@
         "F020N": 5530072948,
         "F021N": 5530072948,
         "F005N": 8.35,
-        "ENDDATE": "2026-12-19T00:00:00.000+00:00"
+        "ENDDATE": "2026-12-26T00:00:00.000+00:00"
       }
     },
     "main_indicators": {
