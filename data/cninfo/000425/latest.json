@@ -2,8 +2,8 @@
   "stock_code": "000425",
   "stock_name": "徐工机械",
   "report_date": "2026-12-26T00:00:00.000+00:00",
-  "fetched_at": "2026-12-28T10:02:48+08:00",
-  "content_hash": "sha256:d5f7b2c5260bcedb09bf649a42fb9402b4ee89f94afd2c5f5a3eea2da2e51ef9",
+  "fetched_at": "2026-12-30T21:56:33+08:00",
+  "content_hash": "sha256:a6169b3f4c19f93d51b02bff3e2bf2d7c9c2c4b579cb3d6c171ac24cf16b59ef",
   "bundle": {
     "company": {
       "stock_code": "000425",
@@ -32,7 +32,7 @@
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 8999488510
+          "value": 9001860895
         },
         {
           "field": "F041N",
@@ -100,7 +100,7 @@
           "field": "F021N",
           "label": "流通股本",
           "unit": "股",
-          "value": 8999488510
+          "value": 9001860895
         },
         "负债率": {
           "field": "F041N",
@@ -160,7 +160,7 @@
         "F115N": null,
         "F111N": 49835852590.67,
         "F020N": 11711210449,
-        "F021N": 8999488510,
+        "F021N": 9001860895,
         "F005N": 2.52,
         "ENDDATE": "2026-12-26T00:00:00.000+00:00"
       }
